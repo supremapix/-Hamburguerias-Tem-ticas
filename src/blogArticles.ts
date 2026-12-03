@@ -1,5 +1,76 @@
 export const NEW_BLOG_POSTS = [
   {
+    "id": "depois-beto-carrero-roteiro-armacao",
+    "slug": "depois-do-beto-carrero-roteiro-trapiche-armacao",
+    "title": "O que fazer no dia seguinte ao Beto Carrero: roteiro no Trapiche da Armação",
+    "category": "Dicas",
+    "excerpt": "Um passeio leve com crianças em Penha: Trapiche da Armação, uma parada cultural e dicas para escolher onde jantar.",
+    "image": "https://img.burgerfilms.com.br/casino-black-jack-double-burger.jpg",
+    "imageAlt": "Foto do Casino Black Jack, hambúrguer do cardápio da Burger Films",
+    "imageCaption": "Foto do cardápio da Burger Films. Consulte a disponibilidade na unidade escolhida.",
+    "imageWidth": 1024,
+    "imageHeight": 1024,
+    "date": "3 de dezembro de 2026",
+    "dateIso": "2026-12-03",
+    "author": "Equipe Burger Films",
+    "readTime": "3 min de leitura",
+    "content": [
+      "Se sobrou uma manhã depois do Beto Carrero, não é preciso encaixar outro dia inteiro de atrações. Na Armação do Itapocorói, em Penha, dá para combinar um passeio curto à beira-mar com uma parada cultural, ajustando o trajeto ao ritmo das crianças."
+    ],
+    "sections": [
+      [
+        "Comece pelo Trapiche da Armação",
+        "Use a Avenida Elizabeth Konder Reis como referência para chegar ao Trapiche. Em vez de programar várias paradas, deixe tempo para observar os barcos da orla e decidir ali se vale continuar. Confira a sinalização no local e não conte com acesso ao píer se houver interdição ou mau tempo."
+      ],
+      [
+        "Capela de São João Batista: uma parada opcional",
+        "A capela aparece no mapa turístico Costa Verde & Mar e no inventário regional da antiga Armação. Se a família ainda estiver animada, passe pelo entorno, usando a Avenida São João como referência. O roteiro não depende de entrar na capela: confirme com o turismo municipal se quiser visitar o interior."
+      ],
+      [
+        "Adapte o roteiro ao clima e ao ritmo da família",
+        "Com carrinho ou criança pequena, combine um ponto de retorno e confira calçadas e travessias na chegada. Se o tempo virar, encurte a caminhada e deixe a praia para outra ocasião. Se quiser entrar na água, consulte o ponto e a data da medição de balneabilidade do IMA e siga a sinalização; a visita à orla não depende de banho."
+      ],
+      [
+        "Escolha a unidade antes de sair para jantar",
+        "A unidade Alfredo Brunetti fica no nº 631 da avenida de mesmo nome. O pub da Eugênio Krause fica no nº 3045. Fora do parque, cada endereço tem sua própria programação. Se a ideia for ver um Dia com personagem na Brunetti, consulte a agenda atual e confirme com a unidade. Em grupo, vale olhar o cardápio antes para decidir entre porções para dividir ou lanches individuais."
+      ]
+    ],
+    "links": [
+      [
+        "Mapa turístico oficial Costa Verde & Mar",
+        "https://citmar.sc.gov.br/uploads/sites/570/2025/09/ALTA-CostaVerdeMar-Mapa-Turistico-A2-594x420mm-Frente-sangria-05mm.pdf"
+      ],
+      [
+        "Inventário turístico da AMFRI: Trapiche e Armação",
+        "https://amfri.org.br/uploads/sites/567/2023/05/347072_Inventario___Penha.pdf#page=45"
+      ],
+      [
+        "Balneabilidade de Penha no IMA",
+        "https://balneabilidade.ima.sc.gov.br/"
+      ],
+      [
+        "Guia para planejar a visita ao Beto Carrero",
+        "/guia-beto-carrero"
+      ],
+      [
+        "Conferir as unidades: Alfredo Brunetti",
+        "/unidade-alfredo"
+      ],
+      [
+        "Conferir as unidades: Eugênio Krause",
+        "/unidade-eugenio"
+      ],
+      [
+        "Ver cardápio",
+        "/#menu"
+      ],
+      [
+        "Ver agenda atual",
+        "/#agenda"
+      ]
+    ]
+  },
+  {
     "id": "natal-encantado-penha-2026",
     "slug": "natal-encantado-penha-roteiro-jantar-na-armacao",
     "title": "Natal Encantado em Penha: como combinar o passeio com um jantar na Armação",

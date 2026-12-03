@@ -38,6 +38,7 @@ export default function EnhancedSEO({ view }: EnhancedSEOProps) {
       <meta property="og:description" content={meta.description} />
       <meta property="og:image" content={meta.ogImage || "https://img.supremasite.com.br/burguer/img-og.webp"} />
       <meta property="og:image:secure_url" content={meta.ogImage || "https://img.supremasite.com.br/burguer/img-og.webp"} />
+      {view === 'home' && <meta property="og:image:type" content="image/jpeg" />}
       {meta.ogImageWidth && meta.ogImageHeight ? <>
         <meta property="og:image:width" content={String(meta.ogImageWidth)} />
         <meta property="og:image:height" content={String(meta.ogImageHeight)} />

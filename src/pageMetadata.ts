@@ -82,5 +82,9 @@ export function getPageMetadata(view: string): SEOMetadata {
       )
     };
   }
+  // Use the new share artwork only on the homepage.
+  if (view === 'home') {
+    return { ...meta, ogImage: 'https://www.burgerfilms.com.br/burger-films-capa-cinema.jpg', ogImageWidth: 1200, ogImageHeight: 630, ogImageAlt: 'Logo da Burger Films e o hambúrguer Casino Black Jack em uma moldura de película de cinema' };
+  }
   return meta;
 }
