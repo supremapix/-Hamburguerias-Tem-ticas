@@ -261,6 +261,50 @@ body {
   animation: star-twinkle 3s ease-in-out infinite;
 }
 
+/* Cinematic Hero Background Slider Motion (Compositor-Only) */
+@keyframes hero-ken-burns {
+  0% {
+    transform: scale(1.01) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.1) translate3d(-1.5%, -0.8%, 0);
+  }
+}
+
+@keyframes hero-progress-fill {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+.animate-hero-ken-burns {
+  animation: hero-ken-burns 8.5s cubic-bezier(0.22, 0.61, 0.36, 1) forwards;
+  will-change: transform;
+}
+
+.animate-hero-progress {
+  transform-origin: left center;
+  animation: hero-progress-fill 7.5s linear forwards;
+  will-change: transform;
+}
+
+.hero-film-grain {
+  background-image: radial-gradient(rgba(255, 246, 229, 0.06) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-ken-burns,
+  .animate-hero-progress,
+  .animate-cinema-spotlight-l,
+  .animate-cinema-spotlight-r {
+    animation: none !important;
+  }
+}
+
 /* custom scrollbar */
 ::-webkit-scrollbar {
   width: 10px;
