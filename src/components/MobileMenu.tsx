@@ -96,6 +96,7 @@ export default function MobileMenu({ isOpen, onClose, onNavigate }: MobileMenuPr
                 >
                   <button
                     onClick={() => handleLinkClick(link)}
+                    data-bf-menu-cta={link.anchor === 'menu' ? '' : undefined}
                     className="w-full flex items-center gap-4 bg-bf-white hover:bg-bf-cream text-bf-black font-baloo-caps text-sm py-3 px-5 rounded-full border-3 border-bf-black shadow-[3px_3px_0px_0px_#1A1A1A] hover:shadow-none hover:translate-x-[2px] hover:translate-y-[2px] transition-all focus:outline-none cursor-pointer text-left"
                   >
                     <span className="w-9 h-9 rounded-full bg-bf-yellow flex items-center justify-center border-2 border-bf-black text-bf-black shrink-0">
