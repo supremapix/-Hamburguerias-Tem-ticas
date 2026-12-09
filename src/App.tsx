@@ -16,6 +16,7 @@ import BackToTop from './components/BackToTop';
 import ShareButton from './components/ShareButton';
 import EnhancedSEO from './components/EnhancedSEO';
 import Celebration from './components/Celebration';
+import BurgerFilmsAnalytics from './components/BurgerFilmsAnalytics';
 import ButtonEffectsEngine from './components/ButtonEffectsEngine';
 
 // Import newly created page components
@@ -254,6 +255,7 @@ export default function App() {
 
         {/* Global premium order & menu party celebration engine */}
         <Celebration />
+        <BurgerFilmsAnalytics />
 
       </div>
     </HelmetProvider>
