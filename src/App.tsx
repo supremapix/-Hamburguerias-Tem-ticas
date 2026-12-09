@@ -16,6 +16,7 @@ import BackToTop from './components/BackToTop';
 import ShareButton from './components/ShareButton';
 import EnhancedSEO from './components/EnhancedSEO';
 import Celebration from './components/Celebration';
+import BurgerFilmsAnalytics from './components/BurgerFilmsAnalytics';
 
 // Import newly created page components
 import QuemSomos from './components/pages/QuemSomos';
@@ -241,6 +242,7 @@ export default function App() {
 
         {/* Suprema Credit Badge persistent on footer */}
         <SupremaCredit />
+        <BurgerFilmsAnalytics />
 
         {/* Premium BackToTop floating film reel button */}
         <BackToTop />
