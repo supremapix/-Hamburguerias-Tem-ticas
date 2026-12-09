@@ -519,14 +519,15 @@ export const MENU_ITEMS: MenuItem[] = [
   }
 ];
 
+// Regra do Omar (09/12/2026): agenda sempre genérica — presença de personagens,
+// sem especificar quais personagens e sem datas. Vale também para o pub.
 export const AGENDA_PERSONAGENS: AgendaItem[] = [
   {
     id: 'sexta',
     day: 'SEXTA',
-    title: 'PERSONAGEM MÁRIO',
-    subtitle: 'O encanador mais famoso e amado dos videogames chega ao Pub para uma noite cheia de super cogumelos, diversão e muitas fotos!',
-    image: '/personagem-mario.svg',
-    dateBadge: '23/10',
+    title: 'PRESENÇA DE PERSONAGENS',
+    subtitle: 'Noite com presença de personagens no Pub: diversão, fotos e muita animação para toda a família!',
+    image: '/personagem-burger-films.webp',
     time: 'A partir das 19h00',
     location: 'Unidade Beto Carrero • Av. Alfredo Brunetti, 631',
     highlight: true
@@ -534,10 +535,9 @@ export const AGENDA_PERSONAGENS: AgendaItem[] = [
   {
     id: 'sabado',
     day: 'SÁBADO',
-    title: 'PERSONAGEM SONIC',
-    subtitle: 'Na velocidade da luz! O ouriço azul mais rápido e radical do planeta traz anéis dourados, aventuras e cliques imperdíveis!',
-    image: '/personagem-sonic.svg',
-    dateBadge: '24/10',
+    title: 'PRESENÇA DE PERSONAGENS',
+    subtitle: 'Presença de personagens para deixar a noite ainda mais mágica, com fotos e momentos inesquecíveis!',
+    image: '/personagem-burger-films.webp',
     time: 'A partir das 19h00',
     location: 'Unidade Beto Carrero • Av. Alfredo Brunetti, 631',
     highlight: true
@@ -545,10 +545,9 @@ export const AGENDA_PERSONAGENS: AgendaItem[] = [
   {
     id: 'domingo',
     day: 'DOMINGO',
-    title: 'PERSONAGEM PATETA',
-    subtitle: 'O cachorrão mais engraçado, desajeitado e carismático dos desenhos desembarca no Pub para uma noite de gargalhadas e momentos mágicos!',
-    image: '/personagem-pateta.svg',
-    dateBadge: '25/10',
+    title: 'PRESENÇA DE PERSONAGENS',
+    subtitle: 'Presença de personagens para fechar o fim de semana com gargalhadas e muita diversão!',
+    image: '/personagem-burger-films.webp',
     time: 'A partir das 19h00',
     location: 'Unidade Beto Carrero • Av. Alfredo Brunetti, 631',
     highlight: true
@@ -573,18 +572,16 @@ export const AGENDA_SEMANAL: AgendaItem[] = [
     subtitle: 'Deliciosas pizzas artesanais temáticas com molhos especiais e bordas recheadas de cinema!',
     image: '/agenda-noite-pizza.svg',
     tagBadge: 'PIZZA FILM\'S',
-    dateBadge: '23/10',
     time: 'A partir das 18h00',
     location: 'Av. Eugênio Krause, 3045 • Centro, Penha - SC'
   },
   {
     id: 'sabado',
     day: 'SÁBADO',
-    title: 'MÚSICA AO VIVO COM RAMON HILÁRIO E LUIZ FERNANDO',
-    subtitle: 'Show ao vivo imperdível com Ramon Hilário e Luiz Fernando no Cajón! Grandes sucessos, chopp gelado e os melhores burgers da cidade!',
+    title: 'MÚSICA AO VIVO',
+    subtitle: 'Show ao vivo imperdível no Pub! Grandes sucessos, chopp gelado e os melhores burgers da cidade!',
     image: '/agenda-musica-aovivo.svg',
     tagBadge: 'AO VIVO • CAJÓN',
-    dateBadge: '24/10',
     time: 'A partir das 19h30',
     location: 'Av. Eugênio Krause, 3045 • Centro, Penha - SC',
     highlight: true
@@ -611,50 +608,8 @@ export function getAgendaEmulatedImage(item: { title?: string; subtitle?: string
   if (text.includes('fechado') || text.includes('quarta') || text.includes('recarregar') || text.includes('intervalo')) {
     return 'https://img.supremasite.com.br/burguer/bgsc.webp';
   }
-  if (text.includes('pateta') || text.includes('goofy')) {
-    return '/personagem-pateta.svg';
-  }
-  if (text.includes('mario') || text.includes('super mario')) {
-    return '/personagem-mario.svg';
-  }
-  if (text.includes('sonic') || text.includes('ouriço') || text.includes('ourico')) {
-    return '/personagem-sonic.svg';
-  }
-  if (text.includes('ramon') || text.includes('hilário') || text.includes('hilario') || text.includes('cajon') || text.includes('cajón') || text.includes('aquino') || text.includes('paulinho') || text.includes('gouvêa') || text.includes('gouvea') || text.includes('música ao vivo') || text.includes('musica ao vivo') || text.includes('show')) {
+  if (text.includes('música ao vivo') || text.includes('musica ao vivo') || text.includes('show')) {
     return '/agenda-musica-aovivo.svg';
-  }
-  if (text.includes('pernalonga') || text.includes('bugs') || text.includes('coelho')) {
-    return '/personagem-pernalonga.svg';
-  }
-  if (text.includes('barbie')) {
-    return '/personagem-barbie.svg';
-  }
-  if (text.includes('woody') || text.includes('xerife') || text.includes('toy story')) {
-    return '/personagem-woody.svg';
-  }
-  if (text.includes('esponja') || text.includes('bob') || text.includes('spongebob')) {
-    return '/personagem-bob-esponja.svg';
-  }
-  if (text.includes('buzz') || text.includes('lightyear')) {
-    return '/personagem-buzz.svg';
-  }
-  if (text.includes('ferro') || text.includes('iron') || text.includes('homem de ferro')) {
-    return '/personagem-homem-de-ferro.svg';
-  }
-  if (text.includes('aranha') || text.includes('spider') || text.includes('peter')) {
-    return '/personagem-aranha.svg';
-  }
-  if (text.includes('marshall') || text.includes('dálmata') || text.includes('dalmata') || text.includes('bombeiro')) {
-    return '/personagem-marshall.svg';
-  }
-  if (text.includes('chase') || text.includes('policial') || text.includes('pastor alemão') || text.includes('pastor alemao')) {
-    return '/personagem-chase.svg';
-  }
-  if (text.includes('sonic') || text.includes('ouriço') || text.includes('ourico')) {
-    return '/personagem-sonic.svg';
-  }
-  if (text.includes('senna') || text.includes('ayrton') || text.includes('piloto') || text.includes('homenagem ayrton')) {
-    return '/personagem-senna.svg';
   }
   if (text.includes('pizza') || text.includes('forno')) {
     return '/agenda-noite-pizza.svg';

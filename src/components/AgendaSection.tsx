@@ -28,31 +28,15 @@ export default function AgendaSection() {
 
   // Itens para o ticker rotativo de cinema gerados dinamicamente
   const tickerItems = [
-    ...AGENDA_PERSONAGENS.map((p) => {
-      const lower = p.title.toLowerCase();
-      let icon = '🎭';
-      if (lower.includes('pernalonga') || lower.includes('bugs')) icon = '🥕';
-      else if (lower.includes('barbie')) icon = '💖';
-      else if (lower.includes('woody')) icon = '🤠';
-      else if (lower.includes('esponja') || lower.includes('bob')) icon = '🧽';
-      else if (lower.includes('buzz')) icon = '🚀';
-      else if (lower.includes('ferro') || lower.includes('iron')) icon = '🦾';
-      else if (lower.includes('mario')) icon = '🍄';
-      else if (lower.includes('sonic')) icon = '🦔';
-      else if (lower.includes('pateta') || lower.includes('goofy')) icon = '🦴';
-      else if (lower.includes('senna')) icon = '🏎️';
-      else if (lower.includes('marshall')) icon = '🚒';
-      else if (lower.includes('chase')) icon = '👮';
-      else if (lower.includes('aranha') || lower.includes('spider')) icon = '🕷️';
-      return {
-        icon,
-        text: `${p.title}${p.dateBadge ? ` ${p.dateBadge}` : ''}`
-      };
-    }),
+    ...AGENDA_PERSONAGENS.map((p) => ({
+      // Regra do Omar (09/12/2026): agenda genérica, sem especificar personagens e sem datas.
+      icon: '🎭',
+      text: `${p.title} (${p.day})`
+    })),
     ...AGENDA_SEMANAL.map((s) => {
       const lower = s.title.toLowerCase();
       let icon = '🍔';
-      if (lower.includes('ramon') || lower.includes('hilário') || lower.includes('hilario') || lower.includes('cajon') || lower.includes('aquino') || lower.includes('paulinho') || lower.includes('música') || lower.includes('musica')) icon = '🎸';
+      if (lower.includes('música') || lower.includes('musica')) icon = '🎸';
       else if (lower.includes('pizza')) icon = '🍕';
       else if (lower.includes('fechado')) icon = '⛔';
       else if (lower.includes('cerveja')) icon = '🍺';

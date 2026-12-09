@@ -3,6 +3,7 @@
   "redirects": [
     { "source": "/centro-penha", "destination": "/bairro-centro", "permanent": true },
     { "source": "/localidade/armacao-penha", "destination": "/bairro-armacao", "permanent": true },
-    { "source": "/localidade/sao-cristovao-penha", "destination": "/bairro-sao-cristovao", "permanent": true }
+    { "source": "/localidade/sao-cristovao-penha", "destination": "/bairro-sao-cristovao", "permanent": true },
+    { "source": "/blog/agenda-personagens-brunetti-novembro-2026", "destination": "/blog/agenda-personagens-brunetti", "permanent": true }
   ]
 }

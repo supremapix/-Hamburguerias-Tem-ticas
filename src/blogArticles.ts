@@ -16,7 +16,7 @@ export const NEW_BLOG_POSTS = [
   "readTime": "3 min de leitura",
   "content": [
     "Penha vai ganhar uma noite diferente: a Burger Films anunciou no Instagram oficial (@burgerfilms_) a Fantasy Night, apresentada como o primeiro baile de máscaras da cidade, em parceria com o Pacífico Bar. A proposta é uma noite de mistério, fantasia, flashback e muita música — no clima de cinema que já é a marca da casa.",
-    "No dia 2 de dezembro de 2026, o perfil oficial liberou o primeiro lote promocional de ingressos. Como lotes, valores e condições podem mudar, esta matéria registra o que foi anunciado; para garantir o seu, confira sempre a publicação mais recente no Instagram oficial ou chame no WhatsApp (47) 99215-5989."
+    "O perfil oficial liberou o primeiro lote promocional de ingressos. Como lotes, valores e condições podem mudar, esta matéria registra o que foi anunciado; para garantir o seu, confira sempre a publicação mais recente no Instagram oficial ou chame no WhatsApp (47) 99215-5989."
   ],
   "sections": [
     [
@@ -25,24 +25,24 @@ export const NEW_BLOG_POSTS = [
     ],
     [
       "Como acompanhar ingressos e novidades",
-      "O primeiro lote promocional foi liberado em 2 de dezembro de 2026 pelo Instagram @burgerfilms_. Novos lotes, data, local e regras de entrada são confirmados nos canais oficiais — não compre de terceiros sem conferir. Quem estiver em Penha para o Beto Carrero pode aproveitar e conhecer as duas unidades: Av. Alfredo Brunetti, 631, na Armação, e Av. Eugênio Krause, 3045, abertas das 18h às 23h30."
+      "O primeiro lote promocional foi liberado pelo Instagram @burgerfilms_. Novos lotes, local e regras de entrada são confirmados nos canais oficiais — não compre de terceiros sem conferir. Quem estiver em Penha para o Beto Carrero pode aproveitar e conhecer as duas unidades: Av. Alfredo Brunetti, 631, na Armação, e Av. Eugênio Krause, 3045, abertas das 18h às 23h30."
     ],
     [
       "Perguntas frequentes",
-      "A Fantasy Night já tem ingressos à venda? Sim: o primeiro lote promocional foi liberado em 2 de dezembro de 2026 no Instagram oficial @burgerfilms_; confira lá os lotes vigentes. Quem organiza? A Burger Films em parceria com o Pacífico Bar. Onde confirmo data e local? Nos canais oficiais da Burger Films (Instagram e WhatsApp (47) 99215-5989), pois a programação pode mudar."
+      "A Fantasy Night já tem ingressos à venda? Sim: o primeiro lote promocional foi liberado no Instagram oficial @burgerfilms_; confira lá os lotes vigentes. Quem organiza? A Burger Films em parceria com o Pacífico Bar. Onde confirmo local e regras? Nos canais oficiais da Burger Films (Instagram e WhatsApp (47) 99215-5989), pois a programação pode mudar."
     ]
   ],
   "faq": [
     [
       "A Fantasy Night já tem ingressos à venda?",
-      "Sim. O primeiro lote promocional foi liberado em 2 de dezembro de 2026 no Instagram oficial @burgerfilms_; confira lá os lotes e condições vigentes."
+      "Sim. O primeiro lote promocional foi liberado no Instagram oficial @burgerfilms_; confira lá os lotes e condições vigentes."
     ],
     [
       "Quem organiza a Fantasy Night em Penha?",
       "A Burger Films, em parceria com o Pacífico Bar. É apresentado como o primeiro baile de máscaras de Penha."
     ],
     [
-      "Onde confirmo data, local e regras da Fantasy Night?",
+      "Onde confirmo local e regras da Fantasy Night?",
       "Nos canais oficiais da Burger Films: Instagram @burgerfilms_ e WhatsApp (47) 99215-5989."
     ]
   ],
@@ -133,7 +133,7 @@ export const NEW_BLOG_POSTS = [
     "slug": "natal-encantado-penha-roteiro-jantar-na-armacao",
     "title": "Natal Encantado em Penha: como combinar o passeio com um jantar na Armação",
     "category": "Dicas",
-    "excerpt": "A Prefeitura divulgou o Natal Encantado de 5 a 23 de dezembro. Veja como encaixar o passeio e o jantar na Armação, em Penha.",
+    "excerpt": "A Prefeitura divulga o Natal Encantado em Penha. Veja como encaixar o passeio e o jantar na Armação.",
     "image": "https://burgerfilms.chefware.com.br/25/600/0/de-volta-para-as-batatas-fritas.jpg",
     "imageAlt": "Porção de batatas da Burger Films, imagem ilustrativa do roteiro",
     "date": "26 de novembro de 2026",
@@ -141,7 +141,7 @@ export const NEW_BLOG_POSTS = [
     "author": "Equipe Burger Films",
     "readTime": "2 min de leitura",
     "content": [
-      "O Natal Encantado de Penha está programado de 5 a 23 de dezembro de 2026. No anúncio da Prefeitura de 24 de novembro, a Avenida Alfredo Brunetti, na Armação, recebe atrações a partir das 20h. A Cantata de Natal de 18 de dezembro está anunciada para o Centro, não para a avenida. Consulte a programação oficial para saber o que acontece em cada dia e confirmar o trecho antes de sair.",
+      "O Natal Encantado de Penha é a programação natalina divulgada pela Prefeitura, com atrações na Avenida Alfredo Brunetti, na Armação, e em outros pontos da cidade. Consulte a programação oficial nos canais da Prefeitura para confirmar locais e horários antes de sair.",
       "Quer combinar o passeio com um jantar? A unidade Alfredo Brunetti da Burger Films fica na Avenida Alfredo Brunetti, 631, na Armação. Use esse endereço para planejar o trajeto. A unidade Eugênio Krause fica em outro ponto de Penha.",
       "Se for com crianças ou em grupo, decida de antemão se prefere jantar antes do passeio ou parar para comer na volta. Combine um ponto de encontro e deixe tempo para o deslocamento. Confira o cardápio, a disponibilidade e o horário da unidade escolhida antes de sair.",
       "O Natal Encantado é um evento municipal, separado da programação da hamburgueria. Confira a agenda da própria Burger Films para saber o que está previsto em cada unidade."
@@ -269,7 +269,7 @@ export const NEW_BLOG_POSTS = [
     "author": "Equipe Burger Films",
     "readTime": "3 min de leitura",
     "content": [
-      "Personagem surpresa é um encontro presencial, quando a casa confirma uma sessão, sem divulgar antes quem vai aparecer. A agenda do site mostra as próximas datas do formato recorrente. Confira o horário com a unidade e se houve alguma mudança antes de sair. Pergunte especificamente pela unidade da Av. Alfredo Brunetti, 631, na Armação, em Penha. A Av. Eugênio Krause, 3045, é o endereço da outra unidade.",
+      "Personagem surpresa é um encontro presencial, quando a casa confirma uma sessão, sem divulgar antes quem vai aparecer. A agenda do site mostra a programação recorrente, com presença de personagens. Confira o horário com a unidade e se houve alguma mudança antes de sair. Pergunte especificamente pela unidade da Av. Alfredo Brunetti, 631, na Armação, em Penha. A Av. Eugênio Krause, 3045, é o endereço da outra unidade.",
       "Ao pedir confirmação pelo WhatsApp, diga a data e quantas pessoas vão. Pergunte se haverá sessão nesse dia, qual o horário e se é preciso reservar. Se a experiência com fotos for importante, pergunte também se haverá uma fila ou outra orientação. Sem resposta afirmativa da casa para a sua data, planeje o jantar sem contar com a atividade.",
       "Se o passeio vier depois do Beto Carrero, deixe margem entre a saída do parque e o jantar. Escolha um horário que faça sentido para o grupo mesmo que não haja sessão. Com crianças pequenas, vale combinar antes se elas querem se aproximar do personagem ou preferem só observar. Se o ambiente ou o tamanho do grupo fizer diferença, avise a equipe ao consultar.",
       "Se não houver sessão no dia, o plano ainda pode funcionar: consulte o cardápio e escolha a unidade que encaixa no trajeto até a hospedagem. Use o guia do parque para montar a logística da viagem e abra a agenda da Burger Films para ver os canais da casa. Assim, o jantar não depende de uma atração que pode mudar."
@@ -298,11 +298,11 @@ export const NEW_BLOG_POSTS = [
     ]
   },
   {
-    "id": "agenda-personagens-nov-2026",
-    "slug": "agenda-personagens-brunetti-novembro-2026",
-    "title": "Personagens na Burger Films: o que a Brunetti anunciou para novembro",
+    "id": "agenda-personagens-brunetti",
+    "slug": "agenda-personagens-brunetti",
+    "title": "Personagens na Burger Films: presença de personagens na Brunetti",
     "category": "Eventos",
-    "excerpt": "Registro da divulgação de 13 a 22 de novembro de 2026 na unidade Alfredo Brunetti, em Penha. Esta publicação não confirma sessões individuais nem futuras.",
+    "excerpt": "A unidade Alfredo Brunetti, em Penha, tem programação com presença de personagens. Veja como acompanhar a agenda e confirmar a visita.",
     "image": "/android-chrome-512x512.png",
     "imageAlt": "Logotipo da Burger Films em Penha",
     "date": "19 de novembro de 2026",
@@ -310,10 +310,10 @@ export const NEW_BLOG_POSTS = [
     "author": "Equipe Burger Films",
     "readTime": "2 min de leitura",
     "content": [
-      "A Burger Films divulgou no Instagram uma programação de personagens entre 13 e 22 de novembro de 2026. A publicação indica a filial da Avenida Alfredo Brunetti, 631, em Penha, próxima ao Beto Carrero World. O anúncio é dessa edição, não uma programação recorrente.",
-      "O anúncio original não confirma uma sessão individual para a data que você pretende visitar, nem detalha horários, reservas ou fotos. Não use esse registro como agenda atual.",
-      "Se a ideia é jantar depois do parque, deixe margem para o deslocamento e confirme o endereço da Brunetti. A Eugênio Krause é outra unidade: não presuma que ela repita a programação divulgada para a Brunetti.",
-      "O período divulgado terminava em 22 de novembro de 2026. Para outras datas, abra a agenda atual e pergunte à unidade se haverá encontro no dia da visita."
+      "A Burger Films divulga no Instagram a programação com presença de personagens na unidade da Avenida Alfredo Brunetti, 631, em Penha, próxima ao Beto Carrero World. A agenda é genérica: sempre há personagens, sem especificação prévia de quais estarão presentes.",
+      "Para saber como estará a programação no dia da sua visita, confira a agenda atual nos canais oficiais e confirme com a unidade horários, reservas e fotos.",
+      "Se a ideia é jantar depois do parque, deixe margem para o deslocamento e confirme o endereço da Brunetti. A Eugênio Krause é outra unidade, com programação própria do pub — também sempre genérica, sem datas especificadas.",
+      "Abra a agenda atual e pergunte à unidade como estará a presença de personagens no dia da visita."
     ],
     "links": [
       [
@@ -375,7 +375,7 @@ export const NEW_BLOG_POSTS = [
     "content": [
       "Na Armação, uma noite de passeio pode incluir jantar temático, menu de uma edição especial ou evento em outro endereço. Antes de sair, confira se o que você encontrou é um cardápio vigente, um registro de festival ou uma programação com data específica.",
       "A primeira edição do Penha à Mesa registrou o menu Tesouros da Armação na Burger Films, com referências a sabores do litoral. A ficha oficial é um registro daquela edição; não significa que a receita, os valores ou as condições continuem disponíveis no cardápio regular.",
-      "Para programação recente da região, o Pacífico Bar divulgou publicamente sua virada de 31 de dezembro de 2026 na Armação. É uma programação do Pacífico, em endereço próprio. Consulte a publicação do organizador para confirmar condições e eventuais mudanças. Ela não substitui a agenda da Burger Films.",
+      "Para programação recente da região, o Pacífico Bar divulga publicamente sua programação especial de virada na Armação. É uma programação do Pacífico, em endereço próprio. Consulte a publicação do organizador para confirmar condições e eventuais mudanças. Ela não substitui a agenda da Burger Films.",
       "Para planejar o jantar, confira os perfis oficiais e confirme endereço, cozinha em funcionamento e necessidade de reserva. Quem vai circular pela cidade pode consultar a Secretaria de Turismo de Penha para organizar o roteiro."
     ],
     "links": [
