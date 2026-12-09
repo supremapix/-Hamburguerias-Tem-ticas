@@ -163,6 +163,19 @@ export default function App() {
                 {/* Weekly Agenda digital flyer card */}
                 <AgendaSection />
 
+                {/* Internal links: blog, unidades e guias (plano de crescimento 09/12) */}
+                <section aria-label="Explore a Burger Films" className="mx-auto w-full max-w-6xl px-4 py-10">
+                  <h2 className="mb-2 text-center font-display text-2xl uppercase text-bf-black md:text-3xl">Onde comer em Penha depois do Beto Carrero?</h2>
+                  <p className="mx-auto mb-6 max-w-2xl text-center text-sm text-gray-700 md:text-base">A Burger Films é a hamburgueria temática de cinema de Penha–SC, com duas unidades na Armação. Escolha por onde começar:</p>
+                  <nav className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                    <a href="/blog/onde-comer-em-penha-a-noite-depois-do-beto-carrero" className="flex min-h-14 items-center justify-center rounded-2xl border-2 border-bf-black bg-bf-yellow px-4 py-3 text-center font-bold text-bf-black shadow-[3px_3px_0_#1a1a1a]">Onde comer à noite em Penha</a>
+                    <a href="/unidade-alfredo" className="flex min-h-14 items-center justify-center rounded-2xl border-2 border-bf-black bg-bf-white px-4 py-3 text-center font-bold text-bf-black shadow-[3px_3px_0_#1a1a1a]">Unidade Alfredo Brunetti, 631</a>
+                    <a href="/unidade-eugenio" className="flex min-h-14 items-center justify-center rounded-2xl border-2 border-bf-black bg-bf-white px-4 py-3 text-center font-bold text-bf-black shadow-[3px_3px_0_#1a1a1a]">Unidade Eugênio Krause, 3045</a>
+                    <a href="/guia-beto-carrero" className="flex min-h-14 items-center justify-center rounded-2xl border-2 border-bf-black bg-bf-white px-4 py-3 text-center font-bold text-bf-black shadow-[3px_3px_0_#1a1a1a]">Guia do Beto Carrero</a>
+                    <a href="/blog" className="flex min-h-14 items-center justify-center rounded-2xl border-2 border-bf-black bg-bf-white px-4 py-3 text-center font-bold text-bf-black shadow-[3px_3px_0_#1a1a1a] sm:col-span-2 lg:col-span-4">Blog: novidades e guias de Penha</a>
+                  </nav>
+                </section>
+
                 {/* FAQ Section */}
                 <FAQSection />
 

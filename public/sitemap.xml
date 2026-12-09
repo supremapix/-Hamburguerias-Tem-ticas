@@ -3,7 +3,7 @@
   <!-- Main Pages -->
   <url>
     <loc>https://www.burgerfilms.com.br/</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://www.burgerfilms.com.br/blog</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -41,7 +41,7 @@
   </url>
   <url>
     <loc>https://www.burgerfilms.com.br/unidade-eugenio</loc>
-    <lastmod>2026-07-04</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -113,6 +113,12 @@
   <url><loc>https://www.burgerfilms.com.br/blog/depois-do-beto-carrero-roteiro-trapiche-armacao</loc><lastmod>2026-12-03</lastmod></url>
   <url>
     <loc>https://www.burgerfilms.com.br/blog/fantasy-night-baile-de-mascaras-em-penha</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.burgerfilms.com.br/blog/onde-comer-em-penha-a-noite-depois-do-beto-carrero</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

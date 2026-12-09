@@ -49,8 +49,8 @@ const baseRestaurantSchema = {
 
 export const GLOBAL_SEO_DATA: Record<string, SEOMetadata> = {
   "home": {
-    title: "Burger Films | Melhor Hamburgueria de Penha - SC | Perto do Beto Carrero",
-    description: "Eleita a melhor hamburgueria de Penha-SC! Saboreie nossos blends artesanais de cinema, rodízio de mini-burgers, pizzas e sobremesas ao lado do Beto Carrero.",
+    title: "Hamburgueria em Penha SC | Burger Films perto do Beto Carrero",
+    description: "Procurando hamburgueria em Penha? A Burger Films é temática de cinema, com 2 unidades perto do Beto Carrero, presença de personagens e delivery. Veja cardápio e endereços — 18h às 23h30.",
     keywords: "hamburgueria em Penha, hamburgueria Penha SC, hambúrguer artesanal Penha, melhor hamburgueria de Penha, pub em Penha SC, delivery de hambúrguer Penha, hamburgueria perto do Beto Carrero",
     canonicalUrl: "https://www.burgerfilms.com.br/",
     ogImage: "https://img.burgerfilms.com.br/meu-churros-favorito.webp",
@@ -158,8 +158,8 @@ export const GLOBAL_SEO_DATA: Record<string, SEOMetadata> = {
     }
   },
   "unidade-eugenio": {
-    title: "Unidade Eugênio Krause | Burger Films no Centro da Armação",
-    description: "Visite nossa unidade na Av. Eugênio Krause no centro de Armação, Penha - SC. Saboreie os melhores blends temáticos em um ambiente aconchegante de cinema.",
+    title: "Burger Films Eugênio Krause, 3045 | Pub e hamburgueria em Penha SC",
+    description: "Burger Films na Av. Eugênio Krause, 3045, Penha–SC: pub temático de cinema com hambúrgueres, pizzas e programação genérica (música ao vivo e presença de personagens). Confira endereço, horário e WhatsApp.",
     keywords: "hamburgueria centro da armação, Unidade Eugenio Krause Penha, pub Penha SC, burger Penha",
     canonicalUrl: "https://www.burgerfilms.com.br/unidade-eugenio",
     ogImage: "https://img.burgerfilms.com.br/meu-churros-favorito.webp",
@@ -209,8 +209,8 @@ export const GLOBAL_SEO_DATA: Record<string, SEOMetadata> = {
     }
   },
   "blog": {
-    title: "Blog Cinematográfico | Burger Films Pub & Delivery em Penha-SC",
-    description: "Fique por dentro das novidades, lançamentos, eventos, promoções e curiosidades dos bastidores da melhor hamburgueria temática de Penha - SC.",
+    title: "Blog Burger Films | Onde comer em Penha e guias do Beto Carrero",
+    description: "Guias de onde comer em Penha–SC, o que fazer depois do Beto Carrero, novidades e bastidores da Burger Films, hamburgueria temática de cinema com 2 unidades na Armação.",
     keywords: "blog Burger Films, novidades hamburgueria Penha, bastidores hamburgueria, promoções hambúrguer Penha SC",
     canonicalUrl: "https://www.burgerfilms.com.br/blog",
     ogImage: "https://img.burgerfilms.com.br/meu-churros-favorito.webp",
@@ -221,8 +221,8 @@ export const GLOBAL_SEO_DATA: Record<string, SEOMetadata> = {
           "@type": "Blog",
           "@id": "https://www.burgerfilms.com.br/blog/#blog",
           "url": "https://www.burgerfilms.com.br/blog",
-          "name": "Blog Cinematográfico | Burger Films",
-          "description": "Bastidores, curiosidades e novidades sobre os melhores hambúrgueres artesanais de Penha - SC."
+          "name": "Blog Burger Films | Onde comer em Penha",
+          "description": "Guias de onde comer em Penha–SC, Beto Carrero e novidades da Burger Films."
         }
       ]
     }

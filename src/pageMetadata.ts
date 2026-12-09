@@ -51,8 +51,8 @@ export function getPageMetadata(view: string): SEOMetadata {
     ogImageAlt: 'Burger Films Penha SC — trio de hambúrgueres artesanais em brioche, pão preto e pão vermelho com batatas fritas em cenário de cinema 35 mm',
   };
   if (view === 'home') {
-    meta.title = 'Burger Films | Hamburgueria em Penha perto do Beto Carrero';
-    meta.description = 'Conheça a Burger Films, hamburgueria temática em Penha SC. Uma opção para turistas, famílias e visitantes do Beto Carrero World. Confira unidades e cardápio.';
+    meta.title = 'Hamburgueria em Penha SC | Burger Films perto do Beto Carrero';
+    meta.description = 'Procurando hamburgueria em Penha? A Burger Films é temática de cinema, com 2 unidades perto do Beto Carrero, presença de personagens e delivery. Veja cardápio e endereços — 18h às 23h30.';
     meta.structuredData = {
       '@context': 'https://schema.org',
       '@graph': [

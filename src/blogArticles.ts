@@ -1,5 +1,95 @@
 export const NEW_BLOG_POSTS = [
 {
+ "id": "onde-comer-penha-noite-beto-carrero",
+ "slug": "onde-comer-em-penha-a-noite-depois-do-beto-carrero",
+ "title": "Onde comer em Penha à noite depois do Beto Carrero",
+ "category": "Dicas",
+ "excerpt": "Saiu do Beto Carrero e bateu a fome? Veja como escolher onde jantar em Penha à noite — hamburgueria temática, pizza, beira-mar ou música ao vivo — e os endereços da Burger Films.",
+ "image": "/blog-capas/onde-comer-em-penha-a-noite-depois-do-beto-carrero.svg",
+ "imageAlt": "Família jantando hambúrgueres artesanais e milk-shakes à noite em hamburgueria temática de cinema, com luzes de marquise e o mar ao fundo em Penha",
+ "imageCaption": "Burger Films — Av. Alfredo Brunetti, 631 (Armação) e Av. Eugênio Krause, 3045, Penha–SC · WhatsApp (47) 99215-5989.",
+ "imageWidth": 1200,
+ "imageHeight": 900,
+ "date": "9 de dezembro de 2026",
+ "dateIso": "2026-12-09",
+ "author": "Equipe Burger Films",
+ "readTime": "4 min de leitura",
+ "content": [
+  "Resposta direta: depois de um dia no Beto Carrero World, a noite em Penha não precisa acabar no hotel. Na Armação você encontra hamburgueria temática, pizza, opções à beira-mar e ambientes com música ao vivo — a escolha depende de quem está com você, do cansaço das crianças e de quanto tempo ainda querem ficar na rua. A Burger Films, hamburgueria temática de cinema, tem duas unidades em Penha–SC abertas das 18h às 23h30 (confira o dia de funcionamento de cada unidade): Av. Alfredo Brunetti, 631, na Armação, e Av. Eugênio Krause, 3045.",
+  "Esta matéria nasceu de uma conversa que aparece toda semana nas redes da cidade: uma hospedagem parceira de Penha publicou um roteiro de noite pós-parque citando hambúrguer temático, pizza, cantinho à beira-mar e música com boa gastronomia. A gente organizou esse roteiro em critérios práticos, para você decidir em dois minutos — sem preços inventados e sem promessa que não esteja nos canais oficiais."
+ ],
+ "sections": [
+  [
+   "1. Com crianças cansadas: jantar temático perto de onde vocês estão",
+   "Se a turma saiu do parque no fim da tarde, priorize um lugar onde a refeição também é programa: ambiente temático de cinema, presença de personagens em dias de agenda (programação genérica, confirmada nos canais oficiais) e cardápio que agrada adultos e crianças — hambúrgueres, pizzas, porções e sobremesas. Na Burger Films, a unidade da Av. Alfredo Brunetti, 631, na Armação, concentra a agenda com presença de personagens; a da Av. Eugênio Krause, 3045, funciona como pub, com música ao vivo e noites temáticas na programação. Confirme o dia de cada unidade no WhatsApp (47) 99215-5989 antes de sair."
+  ],
+  [
+   "2. Em casal ou grupo de amigos: pub, música ao vivo e petiscos",
+   "Para quem quer esticar a noite, um pub com música ao vivo e petiscos para dividir costuma funcionar melhor do que um jantar formal. Veja a programação genérica da unidade Eugênio Krause — música ao vivo, noite da pizza e presença de personagens entram na agenda sem nomes nem datas fixas nesta página, porque a programação muda; os detalhes vigentes ficam sempre no Instagram @burgerfilms_ e no WhatsApp."
+  ],
+  [
+   "3. Quer só comer bem e descansar: delivery na hospedagem",
+   "Se o cansaço venceu, peça delivery e jante na hospedagem. A Burger Films atende Penha pelo WhatsApp (47) 99215-5989; confirme bairro atendido, prazo e cardápio do dia na conversa, porque essas condições variam. Dica prática: peça assim que sair do parque, antes do pico da noite."
+  ],
+  [
+   "4. Beira-mar e passeio leve antes do jantar",
+   "Se ainda sobrar energia, combine um passeio curto na orla da Armação — o Trapiche é o clássico — com o jantar em seguida. Temos um roteiro leve para o dia seguinte ao parque, com Trapiche e parada cultural, linkado abaixo. À noite, confira iluminação, sinalização e o clima antes de caminhar com crianças."
+  ],
+  [
+   "Outras pessoas pesquisaram",
+   "Quem busca onde comer em Penha também procura: hamburgueria perto do Beto Carrero (as duas unidades da Burger Films ficam na Armação, em Penha–SC); restaurante com presença de personagens em Penha (agenda genérica na unidade Alfredo Brunetti, 631 — confirme nos canais oficiais); o que fazer à noite em Penha com crianças (jantar temático, pizza ou passeio leve na orla); e delivery de hambúrguer em Penha (WhatsApp (47) 99215-5989, confirme atendimento do seu bairro)."
+  ],
+  [
+   "Perguntas frequentes",
+   "Onde comer em Penha depois do Beto Carrero? Na Armação há hamburgueria temática, pizza, opções à beira-mar e música ao vivo; a Burger Films tem unidades na Av. Alfredo Brunetti, 631 e na Av. Eugênio Krause, 3045. Qual o horário da Burger Films? Das 18h às 23h30, conferindo o dia de cada unidade nos canais oficiais. Precisa reservar? Para grupos, chame no WhatsApp (47) 99215-5989 e confirme disponibilidade. Tem presença de personagens? Sim, em dias de agenda, de forma genérica nesta página; a programação vigente é confirmada no Instagram @burgerfilms_."
+  ]
+ ],
+ "faq": [
+  [
+   "Onde comer em Penha à noite depois do Beto Carrero?",
+   "Na Armação, em Penha–SC, você encontra hamburgueria temática, pizza, opções à beira-mar e ambientes com música ao vivo. A Burger Films tem duas unidades: Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045."
+  ],
+  [
+   "Qual é o horário da Burger Films em Penha?",
+   "Das 18h às 23h30. Confira o dia de funcionamento de cada unidade nos canais oficiais ou no WhatsApp (47) 99215-5989."
+  ],
+  [
+   "A Burger Films fica dentro do Beto Carrero?",
+   "Não. As duas unidades ficam na Armação, em Penha–SC, fora do parque: Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045."
+  ],
+  [
+   "Tem presença de personagens na Burger Films?",
+   "Sim, em dias de agenda, com programação genérica nesta página. Confirme a programação vigente no Instagram @burgerfilms_ ou no WhatsApp (47) 99215-5989."
+  ]
+ ],
+ "links": [
+  [
+   "Unidade Alfredo Brunetti, 631 — Armação",
+   "/unidade-alfredo"
+  ],
+  [
+   "Unidade Eugênio Krause, 3045",
+   "/unidade-eugenio"
+  ],
+  [
+   "Guia do Beto Carrero e Burger Films em Penha",
+   "/guia-beto-carrero"
+  ],
+  [
+   "O que fazer no dia seguinte ao Beto Carrero: roteiro no Trapiche da Armação",
+   "/blog/depois-do-beto-carrero-roteiro-trapiche-armacao"
+  ],
+  [
+   "Blog da Burger Films",
+   "/blog"
+  ],
+  [
+   "Instagram oficial @burgerfilms_",
+   "https://www.instagram.com/burgerfilms_/"
+  ]
+ ]
+},
+{
   "id": "fantasy-night-baile-de-mascaras-penha",
   "slug": "fantasy-night-baile-de-mascaras-em-penha",
   "title": "Fantasy Night em Penha: o primeiro baile de máscaras da cidade",
