@@ -165,76 +165,116 @@ export default function ShareButton() {
                   initial="hidden"
                   animate="visible"
                   exit="exit"
-                  className="absolute bottom-18 left-0 mb-2 w-76 bg-bf-cream border-4 border-bf-black rounded-[24px] p-5 shadow-[6px_6px_0px_#1A1A1A] text-bf-black font-baloo z-[100] overflow-hidden"
+                  className="absolute bottom-18 left-0 mb-2 w-76 bg-bf-cream border-4 border-bf-black rounded-[24px] shadow-[6px_6px_0px_#1A1A1A] text-bf-black font-baloo z-[100] overflow-visible"
                 >
-                  {/* Decorative film tape */}
-                  <div className="absolute top-0 left-0 right-0 h-2 bg-bf-black flex justify-between px-4 overflow-hidden">
-                    {[...Array(12)].map((_, i) => (
-                      <div key={i} className="w-1 h-1 bg-bf-yellow rounded-full mt-0.5" />
-                    ))}
-                  </div>
-
-                  <div className="flex items-center justify-between mb-3 border-b-2 border-dashed border-bf-black/10 pb-2 mt-1">
-                    <div className="flex items-center gap-1.5 text-bf-red font-baloo-caps text-[11px] font-black uppercase tracking-widest">
-                      <Sparkles className="w-3.5 h-3.5 fill-bf-red" />
-                      <span>COMPARTILHE O SABOR!</span>
+                  {/* Mascote Oficial "Direto de Hollywood" no topo do card Compartilhar */}
+                  <motion.div
+                    initial={{ y: 24, opacity: 0, scale: 0.75, rotate: -8 }}
+                    animate={{ y: 0, opacity: 1, scale: 1, rotate: -2 }}
+                    exit={{ y: 14, opacity: 0, scale: 0.85 }}
+                    transition={{ type: 'spring', stiffness: 260, damping: 16, delay: 0.06 }}
+                    className="pointer-events-none select-none absolute -top-20 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center"
+                  >
+                    {/* Balãozinho divertido estilo gibi de cinema */}
+                    <div className="mb-[-10px] z-10 bg-bf-yellow text-bf-black font-baloo-caps text-[10px] font-black px-3 py-0.5 rounded-full border-2 border-bf-black shadow-[2px_2px_0_#1A1A1A] whitespace-nowrap flex items-center gap-1">
+                      <Sparkles className="w-3 h-3 text-bf-red shrink-0" />
+                      <span>DIRETO DE HOLLYWOOD! 🎬</span>
                     </div>
-                    <button 
-                      onClick={() => setIsOpen(false)}
-                      className="text-gray-400 hover:text-bf-black transition-colors"
-                    >
-                      <X className="w-4 h-4 stroke-[2.5px]" />
-                    </button>
-                  </div>
 
-                  <p className="text-[11px] text-gray-500 font-medium leading-relaxed mb-4">
-                    Mostre aos seus amigos a melhor hamburgueria temática de Penha-SC! Escolha uma das redes abaixo:
-                  </p>
+                    <img
+                      src="https://img.supremasite.com.br/burguer/bg.webp"
+                      alt="Personagem Oficial Burger Films — Direto de Hollywood"
+                      referrerPolicy="no-referrer"
+                      onError={(e) => {
+                        const img = e.currentTarget as HTMLImageElement;
+                        const step = img.dataset.fallbackStep;
+                        if (!step) {
+                          img.dataset.fallbackStep = '1';
+                          img.src = 'https://img.supremasite.com.br/burguer/bgsc.webp';
+                        } else if (step === '1') {
+                          img.dataset.fallbackStep = '2';
+                          img.src = '/bgsc.webp';
+                        }
+                      }}
+                      className="w-24 h-24 object-contain drop-shadow-[0_10px_18px_rgba(0,0,0,0.45)]"
+                    />
+                  </motion.div>
 
-                  {/* Social Networks List */}
-                  <div className="grid grid-cols-5 gap-2.5 mb-4">
-                    {shareLinks.map((link) => {
-                      const Icon = link.icon;
-                      return (
-                        <a
-                          key={link.name}
-                          href={link.url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          title={`Compartilhar no ${link.name}`}
-                          className={`w-10 h-10 rounded-full flex items-center justify-center text-white border-2 border-bf-black shadow-[2px_2px_0px_#1A1A1A] active:translate-y-[2px] active:shadow-none transition-all ${link.color}`}
-                        >
-                          <Icon className="w-4.5 h-4.5 fill-current" />
-                        </a>
-                      );
-                    })}
-                  </div>
+                  {/* Conteúdo interno do card com recorte arredondado */}
+                  <div className="relative overflow-hidden rounded-[20px] p-5 pt-7">
+                    {/* Decorative film tape */}
+                    <div className="absolute top-0 left-0 right-0 h-2 bg-bf-black flex justify-between px-4 overflow-hidden">
+                      {[...Array(12)].map((_, i) => (
+                        <div key={i} className="w-1 h-1 bg-bf-yellow rounded-full mt-0.5" />
+                      ))}
+                    </div>
 
-                  {/* Actions Area */}
-                  <div className="space-y-2.5 pt-1 border-t-2 border-dashed border-bf-black/10">
-                    {/* Copy Link Button */}
-                    <button
-                      onClick={handleCopyLink}
-                      className="w-full flex items-center justify-between bg-bf-white hover:bg-bf-yellow text-bf-black text-xs font-baloo-caps font-black px-4 py-2.5 rounded-xl border-2 border-bf-black shadow-[2.5px_2.5px_0px_#1A1A1A] hover:shadow-none hover:translate-x-[1px] hover:translate-y-[1px] transition-all cursor-pointer"
-                    >
-                      <span className="flex items-center gap-2">
-                        {isCopied ? <Check className="w-4 h-4 text-green-600 stroke-[3px]" /> : <Copy className="w-4 h-4 text-bf-black stroke-[2.5px]" />}
-                        <span>COPIAR LINK DA PÁGINA</span>
-                      </span>
-                      {isCopied && <span className="text-[9px] text-green-600 font-bold uppercase">Copiado!</span>}
-                    </button>
+                    <div className="flex items-center justify-between mb-3 border-b-2 border-dashed border-bf-black/10 pb-2 mt-1">
+                      <div className="flex items-center gap-1.5 text-bf-red font-baloo-caps text-[11px] font-black uppercase tracking-widest">
+                        <Sparkles className="w-3.5 h-3.5 fill-bf-red" />
+                        <span>COMPARTILHE O SABOR!</span>
+                      </div>
+                      <button
+                        type="button"
+                        aria-label="Fechar card de compartilhamento"
+                        onClick={() => setIsOpen(false)}
+                        className="text-gray-400 hover:text-bf-black transition-colors cursor-pointer"
+                      >
+                        <X className="w-4 h-4 stroke-[2.5px]" />
+                      </button>
+                    </div>
 
-                    {/* Copy Description Button */}
-                    <button
-                      onClick={handleCopyDesc}
-                      className="w-full flex items-center justify-between bg-bf-white hover:bg-bf-red hover:text-white text-bf-black text-xs font-baloo-caps font-black px-4 py-2.5 rounded-xl border-2 border-bf-black shadow-[2.5px_2.5px_0px_#1A1A1A] hover:shadow-none hover:translate-x-[1px] hover:translate-y-[1px] transition-all cursor-pointer"
-                    >
-                      <span className="flex items-center gap-2">
-                        {isDescCopied ? <Check className="w-4 h-4 text-green-400 stroke-[3px] fill-none" /> : <FileText className="w-4 h-4 stroke-[2.5px]" />}
-                        <span>COPIAR DESCRIÇÃO</span>
-                      </span>
-                      {isDescCopied && <span className="text-[9px] text-green-400 font-bold uppercase">Copiado!</span>}
-                    </button>
+                    <p className="text-[11px] text-gray-500 font-medium leading-relaxed mb-4">
+                      Mostre aos seus amigos a melhor hamburgueria temática de Penha-SC! Escolha uma das redes abaixo:
+                    </p>
+
+                    {/* Social Networks List */}
+                    <div className="grid grid-cols-5 gap-2.5 mb-4">
+                      {shareLinks.map((link) => {
+                        const Icon = link.icon;
+                        return (
+                          <a
+                            key={link.name}
+                            href={link.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            title={`Compartilhar no ${link.name}`}
+                            className={`w-10 h-10 rounded-full flex items-center justify-center text-white border-2 border-bf-black shadow-[2px_2px_0px_#1A1A1A] active:translate-y-[2px] active:shadow-none transition-all ${link.color}`}
+                          >
+                            <Icon className="w-4.5 h-4.5 fill-current" />
+                          </a>
+                        );
+                      })}
+                    </div>
+
+                    {/* Actions Area */}
+                    <div className="space-y-2.5 pt-1 border-t-2 border-dashed border-bf-black/10">
+                      {/* Copy Link Button */}
+                      <button
+                        type="button"
+                        onClick={handleCopyLink}
+                        className="w-full flex items-center justify-between bg-bf-white hover:bg-bf-yellow text-bf-black text-xs font-baloo-caps font-black px-4 py-2.5 rounded-xl border-2 border-bf-black shadow-[2.5px_2.5px_0px_#1A1A1A] hover:shadow-none hover:translate-x-[1px] hover:translate-y-[1px] transition-all cursor-pointer"
+                      >
+                        <span className="flex items-center gap-2">
+                          {isCopied ? <Check className="w-4 h-4 text-green-600 stroke-[3px]" /> : <Copy className="w-4 h-4 text-bf-black stroke-[2.5px]" />}
+                          <span>COPIAR LINK DA PÁGINA</span>
+                        </span>
+                        {isCopied && <span className="text-[9px] text-green-600 font-bold uppercase">Copiado!</span>}
+                      </button>
+
+                      {/* Copy Description Button */}
+                      <button
+                        type="button"
+                        onClick={handleCopyDesc}
+                        className="w-full flex items-center justify-between bg-bf-white hover:bg-bf-red hover:text-white text-bf-black text-xs font-baloo-caps font-black px-4 py-2.5 rounded-xl border-2 border-bf-black shadow-[2.5px_2.5px_0px_#1A1A1A] hover:shadow-none hover:translate-x-[1px] hover:translate-y-[1px] transition-all cursor-pointer"
+                      >
+                        <span className="flex items-center gap-2">
+                          {isDescCopied ? <Check className="w-4 h-4 text-green-400 stroke-[3px] fill-none" /> : <FileText className="w-4 h-4 stroke-[2.5px]" />}
+                          <span>COPIAR DESCRIÇÃO</span>
+                        </span>
+                        {isDescCopied && <span className="text-[9px] text-green-400 font-bold uppercase">Copiado!</span>}
+                      </button>
+                    </div>
                   </div>
                 </motion.div>
               )}
