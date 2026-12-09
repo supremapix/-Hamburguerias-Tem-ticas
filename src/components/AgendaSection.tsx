@@ -1,42 +1,70 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { AGENDA_SEMANAL, getAgendaEmulatedImage } from '../data';
-import type { AgendaItem } from '../types';
-import { BRUNETTI_AGENDA_DAYS, BRUNETTI_AGENDA_LABEL, BURGER_INSTAGRAM, SURPRISE_ARTICLE, SURPRISE_WHATSAPP } from '../surpriseAgenda';
+import { AGENDA_PERSONAGENS, AGENDA_SEMANAL, getAgendaEmulatedImage } from '../data';
 import { MapPin, Sparkles, Smile, Calendar, Clapperboard, Star, MessageCircle, Flame, Ticket, Navigation, Clock } from 'lucide-react';
 
 export default function AgendaSection() {
   const [activeTab, setActiveTab] = useState<'personagens' | 'semanal'>('personagens');
   const [, setHoveredItemId] = useState<string | null>(null);
 
-  const isSurprise = activeTab === 'personagens';
-  const currentItems: AgendaItem[] = isSurprise
-    ? BRUNETTI_AGENDA_DAYS.map(day => ({
-        id: day, day, title: BRUNETTI_AGENDA_LABEL, image: '',
-        subtitle: 'Encontro presencial na unidade Alfredo Brunetti.',
-        location: 'Av. Alfredo Brunetti, 631 • Armação, Penha - SC',
-      }))
-    : AGENDA_SEMANAL;
+  const currentItems = activeTab === 'personagens' ? AGENDA_PERSONAGENS : AGENDA_SEMANAL;
   const currentAddress = activeTab === 'personagens' ? 'AV. ALFREDO BRUNETTI, 631' : 'AV. EUGÊNIO KRAUSE, 3045';
   const currentDetails = activeTab === 'personagens' 
     ? 'Penha - SC (Pertinho do Beto Carrero World!)'
-    : 'Armação, Penha - SC';
+    : 'Centro, Penha - SC';
   
   const googleMapsUrl = activeTab === 'personagens'
     ? 'https://maps.google.com/?q=Av.+Alfredo+Brunetti,+631+-+Armacao,+Penha+-+SC'
-    : 'https://maps.google.com/?q=Av.+Eug%C3%AAnio+Krause,+3045+-+Armacao,+Penha+-+SC';
+    : 'https://maps.google.com/?q=Av.+Eug%C3%AAnio+Krause,+3045+-+Centro,+Penha+-+SC';
 
-  const whatsappUrl = isSurprise ? SURPRISE_WHATSAPP : `https://wa.me/5547992155989?text=${encodeURIComponent('Olá! Gostaria de consultar a programação atual da unidade da Av. Eugênio Krause, 3045.')}`;
+  const reservationMessage = encodeURIComponent(
+    `Olá Burger Film's! 🎬 Gostaria de reservar uma mesa para a programação de ${
+      activeTab === 'personagens' 
+        ? 'Personagens (Unidade Beto Carrero • Av. Alfredo Brunetti, 631)' 
+        : 'Agenda Semanal (Unidade Centro • Av. Eugênio Krause, 3045)'
+    }!`
+  );
+  const whatsappUrl = `https://wa.me/5547992155989?text=${reservationMessage}`;
+
+  // Itens para o ticker rotativo de cinema gerados dinamicamente
   const tickerItems = [
-    ...(isSurprise ? [{ icon: '🎭', text: `${BRUNETTI_AGENDA_LABEL} às sextas, sábados e domingos • Unidade Brunetti` }] : []),
-    ...AGENDA_SEMANAL.map(item => ({
-      icon: item.id === 'sexta' ? '🍕' : item.id === 'sabado' ? '🎸' : item.id === 'domingo-quinta' ? '🍔' : 'ℹ️',
-      text: item.id === 'quarta' ? 'Confira os horários do pub' : item.id === 'domingo-quinta' ? 'Consulte a disponibilidade do rodízio' : item.title
-    }))
+    ...AGENDA_PERSONAGENS.map((p) => {
+      const lower = p.title.toLowerCase();
+      let icon = '🎭';
+      if (lower.includes('pernalonga') || lower.includes('bugs')) icon = '🥕';
+      else if (lower.includes('barbie')) icon = '💖';
+      else if (lower.includes('woody')) icon = '🤠';
+      else if (lower.includes('esponja') || lower.includes('bob')) icon = '🧽';
+      else if (lower.includes('buzz')) icon = '🚀';
+      else if (lower.includes('ferro') || lower.includes('iron')) icon = '🦾';
+      else if (lower.includes('mario')) icon = '🍄';
+      else if (lower.includes('sonic')) icon = '🦔';
+      else if (lower.includes('pateta') || lower.includes('goofy')) icon = '🦴';
+      else if (lower.includes('senna')) icon = '🏎️';
+      else if (lower.includes('marshall')) icon = '🚒';
+      else if (lower.includes('chase')) icon = '👮';
+      else if (lower.includes('aranha') || lower.includes('spider')) icon = '🕷️';
+      return {
+        icon,
+        text: `${p.title}${p.dateBadge ? ` ${p.dateBadge}` : ''}`
+      };
+    }),
+    ...AGENDA_SEMANAL.map((s) => {
+      const lower = s.title.toLowerCase();
+      let icon = '🍔';
+      if (lower.includes('ramon') || lower.includes('hilário') || lower.includes('hilario') || lower.includes('cajon') || lower.includes('aquino') || lower.includes('paulinho') || lower.includes('música') || lower.includes('musica')) icon = '🎸';
+      else if (lower.includes('pizza')) icon = '🍕';
+      else if (lower.includes('fechado')) icon = '⛔';
+      else if (lower.includes('cerveja')) icon = '🍺';
+      return {
+        icon,
+        text: `${s.title} (${s.day})`
+      };
+    })
   ];
 
   return (
-    <section id="agenda" className="scroll-mt-24 py-24 bg-bf-cream relative overflow-hidden">
+    <section id="agenda" className="py-24 bg-bf-cream relative overflow-hidden">
       
       {/* Hollywood Cinema Spotlight Beams */}
       <div className="absolute -top-32 -left-20 w-96 h-[600px] bg-gradient-to-b from-yellow-300/35 via-amber-400/10 to-transparent blur-3xl pointer-events-none origin-top animate-cinema-spotlight-l" />
@@ -82,7 +110,7 @@ export default function AgendaSection() {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-bf-red"></span>
             </span>
-            <span className="tracking-wider">AGENDA: VEJA A PROGRAMAÇÃO</span>
+            <span className="tracking-wider">PROGRAMAÇÃO OFICIAL ATUALIZADA</span>
             <Flame className="w-3.5 h-3.5 text-bf-red animate-bounce" />
           </motion.div>
         </div>
@@ -123,10 +151,10 @@ export default function AgendaSection() {
             }`}
           >
             <Smile className={`w-5 h-5 ${activeTab === 'personagens' ? 'text-bf-red animate-bounce' : ''}`} />
-            <span>🎭 {BRUNETTI_AGENDA_LABEL}</span>
+            <span>🎭 AGENDA DE PERSONAGENS</span>
             {activeTab === 'personagens' && (
               <span className="absolute -top-2 -right-2 bg-bf-red text-white text-[9px] px-2 py-0.5 rounded-full font-black animate-pulse-whatsapp border border-bf-black">
-                PRESENCIAL
+                VIP
               </span>
             )}
           </button>
@@ -178,13 +206,13 @@ export default function AgendaSection() {
           <div className="text-center pt-2 pb-4">
             <h3 className="text-2xl sm:text-3xl font-display uppercase tracking-wider text-bf-yellow flex items-center justify-center gap-2">
               <Sparkles className="w-6 h-6 text-bf-yellow animate-pulse" />
-              <span>{activeTab === 'personagens' ? BRUNETTI_AGENDA_LABEL : 'AGENDA SEMANAL'}</span>
+              <span>{activeTab === 'personagens' ? 'AGENDA DE PERSONAGENS' : 'AGENDA SEMANAL'}</span>
               <Sparkles className="w-6 h-6 text-bf-yellow animate-pulse" />
             </h3>
             <p className="text-xs sm:text-sm font-baloo text-gray-300 font-semibold mt-1">
               {activeTab === 'personagens'
-                ? 'Encontros presenciais às sextas, sábados e domingos. A identidade é surpresa. Horários e programação podem mudar.'
-                : 'Consulte o funcionamento e as atrações da unidade da Av. Eugênio Krause.'}
+                ? 'Encontros especiais, sessões de fotos e momentos inesquecíveis'
+                : 'Pizzas artesanais, rodízio de mini burgers e experiências gastronômicas'}
             </p>
           </div>
 
@@ -216,20 +244,16 @@ export default function AgendaSection() {
                   
                   {/* Circular Character/Event Thumbnail Overlapping on the Left */}
                   <div className="absolute -left-3 sm:-left-6 md:-left-8 top-1/2 -translate-y-1/2 w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 rounded-full border-3 md:border-4 border-bf-black bg-bf-yellow shadow-[0_8px_20px_rgba(0,0,0,0.6)] overflow-hidden shrink-0 z-20 group-hover:scale-110 group-hover:ring-4 group-hover:ring-bf-yellow transition-all duration-300">
-                    {isSurprise ? (
-                      <div className="flex h-full w-full items-center justify-center bg-bf-yellow text-bf-black" aria-hidden="true"><Clapperboard className="size-8 sm:size-10" /></div>
-                    ) : (
-                        <img
-                        src={getAgendaEmulatedImage(item)}
-                        alt={item.title}
-                        referrerPolicy="no-referrer"
-                        onError={(e) => {
-                          const target = e.currentTarget as HTMLImageElement;
-                          target.src = 'https://img.supremasite.com.br/burguer/bgsc.webp';
-                        }}
-                        className="w-full h-full object-cover group-hover:rotate-6 group-hover:scale-110 transition-transform duration-300"
-                      />
-                    )}
+                    <img
+                      src={getAgendaEmulatedImage(item)}
+                      alt={item.title}
+                      referrerPolicy="no-referrer"
+                      onError={(e) => {
+                        const target = e.currentTarget as HTMLImageElement;
+                        target.src = 'https://img.supremasite.com.br/burguer/bgsc.webp';
+                      }}
+                      className="w-full h-full object-cover group-hover:rotate-6 group-hover:scale-110 transition-transform duration-300"
+                    />
                   </div>
 
                   {/* White / Cream Pill Container */}
@@ -255,8 +279,8 @@ export default function AgendaSection() {
                           )}
 
                           {item.highlight && (
-                            <span className="bg-amber-100 text-amber-900 border border-amber-300 text-[10px] font-baloo-caps font-bold px-2 py-0.5 rounded-full inline-block">
-                              ★ DESTAQUE
+                            <span className="bg-amber-100 text-amber-900 border border-amber-300 text-[10px] font-baloo-caps font-bold px-2 py-0.5 rounded-full hidden sm:inline-block">
+                              ★ IMPERDÍVEL
                             </span>
                           )}
 
@@ -289,18 +313,20 @@ export default function AgendaSection() {
                         )}
                       </div>
 
+                      {/* Right Date Badge */}
+                      {item.dateBadge && (
+                        <div className="absolute right-3 sm:right-6 top-3 sm:top-1/2 sm:-translate-y-1/2 bg-bf-red text-bf-white text-xs sm:text-sm font-baloo-caps font-extrabold px-3 py-1.5 rounded-full border-2 border-bf-black shadow-lg rotate-3 group-hover:rotate-12 group-hover:scale-110 transition-transform duration-200 select-none flex items-center gap-1">
+                          <span>📅</span>
+                          <span>{item.dateBadge}</span>
+                        </div>
+                      )}
+
                     </div>
 
                   </div>
 
                 </motion.div>
               ))}
-              {isSurprise && (
-                <p className="mt-2 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm font-bold text-bf-yellow">
-                  <a className="underline" href={BURGER_INSTAGRAM} target="_blank" rel="noopener noreferrer">Instagram oficial</a>
-                  <a className="underline" href={SURPRISE_ARTICLE}>Guia para planejar a visita</a>
-                </p>
-              )}
             </motion.div>
           </AnimatePresence>
 
@@ -318,7 +344,7 @@ export default function AgendaSection() {
                 <MapPin className="w-5 h-5 text-bf-yellow" />
               </div>
               <div className="text-left">
-                <p className="text-xs text-gray-400 font-baloo uppercase tracking-wider font-semibold">{isSurprise ? 'Unidade do encontro:' : 'Endereço da unidade:'}</p>
+                <p className="text-xs text-gray-400 font-baloo uppercase tracking-wider font-semibold">Local do Evento:</p>
                 <p className="text-sm sm:text-base font-display tracking-wider text-bf-yellow group-hover:underline flex items-center gap-1">
                   <span>{currentAddress}</span>
                   <Navigation className="w-3.5 h-3.5 inline opacity-70" />
@@ -339,7 +365,7 @@ export default function AgendaSection() {
               className="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-gradient-to-r from-bf-yellow to-amber-500 text-bf-black font-baloo-caps text-xs sm:text-sm font-black border-3 border-bf-black shadow-[4px_4px_0px_0px_#FFFFFF] hover:shadow-[2px_2px_0px_0px_#FFFFFF] transition-all flex items-center justify-center gap-2 shrink-0 group cursor-pointer"
             >
               <Ticket className="w-5 h-5 text-bf-black group-hover:rotate-12 transition-transform" />
-              <span>{isSurprise ? 'CONSULTAR HORÁRIO NO WHATSAPP' : 'CONSULTAR PROGRAMAÇÃO'}</span>
+              <span>GARANTIR MESA / RESERVAR VIA WHATSAPP</span>
               <MessageCircle className="w-4 h-4 text-bf-black ml-1" />
             </motion.a>
 
@@ -354,3 +380,4 @@ export default function AgendaSection() {
     </section>
   );
 }
+
