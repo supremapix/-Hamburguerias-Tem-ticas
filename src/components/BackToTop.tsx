@@ -128,17 +128,34 @@ export default function BackToTop() {
             )}
           </AnimatePresence>
 
-          {/* Core Clickable Area */}
-          <button
+          {/* Core Clickable Area with JS Float Levitation & Magnetic Physics */}
+          <motion.button
+            type="button"
+            data-float-btn="true"
             onClick={handleClick}
             onMouseEnter={() => setIsHovered(true)}
             onMouseLeave={() => setIsHovered(false)}
-            className="relative w-14 h-14 md:w-14 md:h-14 w-12 h-12 flex items-center justify-center rounded-full bg-bf-black text-bf-yellow border-2 border-bf-yellow cursor-pointer shadow-lg active:scale-92 transition-all group focus:outline-none focus:ring-2 focus:ring-bf-yellow select-none"
+            animate={
+              reducedMotion
+                ? {}
+                : {
+                    y: isHovered ? -4 : [0, -5, 0],
+                  }
+            }
+            transition={
+              isHovered
+                ? { type: 'spring', stiffness: 320, damping: 18 }
+                : { duration: 3.4, repeat: Infinity, ease: 'easeInOut' }
+            }
+            whileTap={reducedMotion ? undefined : { scale: 0.9 }}
+            className="relative w-12 h-12 md:w-14 md:h-14 flex items-center justify-center rounded-full bg-bf-black text-bf-yellow border-2 border-bf-yellow cursor-pointer shadow-lg transition-shadow group focus:outline-none focus-visible:ring-2 focus-visible:ring-bf-yellow select-none"
             style={{
               // Film grain texture
               backgroundImage: `radial-gradient(circle, rgba(255,255,255,0.04) 1.2px, transparent 1.2px)`,
               backgroundSize: '4px 4px',
-              boxShadow: isHovered && !reducedMotion ? '0 0 20px rgba(255, 193, 7, 0.5)' : '',
+              boxShadow: isHovered && !reducedMotion
+                ? '0 0 24px rgba(255, 184, 0, 0.65), 0 8px 20px rgba(0,0,0,0.45)'
+                : '0 8px 18px rgba(0,0,0,0.38)',
             }}
           >
             {/* SVG Progress Ring */}
@@ -232,7 +249,7 @@ export default function BackToTop() {
             >
               <ChevronUp className="w-5 h-5 stroke-[3px]" />
             </motion.div>
-          </button>
+          </motion.button>
         </motion.div>
       )}
     </AnimatePresence>

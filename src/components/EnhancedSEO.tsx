@@ -36,14 +36,14 @@ export default function EnhancedSEO({ view }: EnhancedSEOProps) {
       <meta property="og:type" content={view.startsWith("blog/")?"article":"website"} />
       <meta property="og:title" content={meta.title} />
       <meta property="og:description" content={meta.description} />
-      <meta property="og:image" content={meta.ogImage || "https://img.supremasite.com.br/burguer/img-og.webp"} />
-      <meta property="og:image:secure_url" content={meta.ogImage || "https://img.supremasite.com.br/burguer/img-og.webp"} />
-      {view === 'home' && <meta property="og:image:type" content="image/jpeg" />}
+      <meta property="og:image" content={meta.ogImage || "https://www.burgerfilms.com.br/burger-films-capa-cinema.jpg"} />
+      <meta property="og:image:secure_url" content={meta.ogImage || "https://www.burgerfilms.com.br/burger-films-capa-cinema.jpg"} />
+      {!view.startsWith("blog/") && <meta property="og:image:type" content="image/jpeg" />}
       {meta.ogImageWidth && meta.ogImageHeight ? <>
         <meta property="og:image:width" content={String(meta.ogImageWidth)} />
         <meta property="og:image:height" content={String(meta.ogImageHeight)} />
-      </> : !view.startsWith("blog/") && <><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /></>}
-      <meta property="og:image:alt" content={meta.ogImageAlt || "Burger Films - Hamburgueria Temática em Penha SC perto do Beto Carrero"} />
+      </> : !view.startsWith("blog/") && <><meta property="og:image:width" content="1376" /><meta property="og:image:height" content="768" /></>}
+      <meta property="og:image:alt" content={meta.ogImageAlt || "Burger Films Penha SC — trio de hambúrgueres artesanais em brioche, pão preto e pão vermelho com batatas fritas em cenário de cinema 35 mm"} />
       <meta property="og:url" content={meta.canonicalUrl} />
       <meta property="og:site_name" content="Burger Films Pub & Delivery" />
       <meta property="og:locale" content="pt_BR" />
@@ -52,7 +52,7 @@ export default function EnhancedSEO({ view }: EnhancedSEOProps) {
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={meta.title} />
       <meta name="twitter:description" content={meta.description} />
-      <meta name="twitter:image" content={meta.ogImage || "https://img.supremasite.com.br/burguer/img-og.webp"} />
+      <meta name="twitter:image" content={meta.ogImage || "https://www.burgerfilms.com.br/burger-films-capa-cinema.jpg"} />
 
       {/* Resource Hints */}
       <link rel="preconnect" href="https://fonts.googleapis.com" />

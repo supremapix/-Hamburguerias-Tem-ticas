@@ -21,7 +21,10 @@ export function getPageMetadata(view: string): SEOMetadata {
       title: heading + ' | Burger Films',
       description, canonicalUrl,
       keywords: 'Beto Carrero World, Penha SC, Armação, Burger Films',
-      ogImage: 'https://img.supremasite.com.br/burguer/img-og.webp',
+      ogImage: 'https://www.burgerfilms.com.br/burger-films-capa-cinema.jpg',
+      ogImageWidth: 1376,
+      ogImageHeight: 768,
+      ogImageAlt: 'Burger Films Penha SC — trio de hambúrgueres artesanais em brioche, pão preto e pão vermelho com batatas fritas em cenário de cinema 35 mm',
       structuredData: {
         '@context': 'https://schema.org',
         '@graph': [
@@ -36,11 +39,17 @@ export function getPageMetadata(view: string): SEOMetadata {
     };
   }
   if (view === 'cardapio-imprimir') {
-    return { ...GLOBAL_SEO_DATA.home, title: 'Cardápio para imprimir | Burger Films', canonicalUrl: 'https://www.burgerfilms.com.br/cardapio-imprimir' };
+    return { ...GLOBAL_SEO_DATA.home, title: 'Cardápio para imprimir | Burger Films', canonicalUrl: 'https://www.burgerfilms.com.br/cardapio-imprimir', ogImage: 'https://www.burgerfilms.com.br/burger-films-capa-cinema.jpg', ogImageWidth: 1376, ogImageHeight: 768 };
   }
   const neighborhood = NEIGHBORHOODS.find(item => item.slug === view);
   const original = neighborhood?.seo ?? GLOBAL_SEO_DATA[view] ?? GLOBAL_SEO_DATA['not-found'];
-  const meta = { ...original, ogImage: 'https://img.supremasite.com.br/burguer/img-og.webp' };
+  const meta = {
+    ...original,
+    ogImage: 'https://www.burgerfilms.com.br/burger-films-capa-cinema.jpg',
+    ogImageWidth: 1376,
+    ogImageHeight: 768,
+    ogImageAlt: 'Burger Films Penha SC — trio de hambúrgueres artesanais em brioche, pão preto e pão vermelho com batatas fritas em cenário de cinema 35 mm',
+  };
   if (view === 'home') {
     meta.title = 'Burger Films | Hamburgueria em Penha perto do Beto Carrero';
     meta.description = 'Conheça a Burger Films, hamburgueria temática em Penha SC. Uma opção para turistas, famílias e visitantes do Beto Carrero World. Confira unidades e cardápio.';
@@ -70,8 +79,7 @@ export function getPageMetadata(view: string): SEOMetadata {
       }
     };
   }
-  // Use the established brand artwork instead of the dessert photo previously
-  // assigned to every restaurant's logo and image.
+  // Use the established cinema artwork on restaurant entities and share cards.
   if (meta.structuredData['@graph']) {
     meta.structuredData = {
       ...meta.structuredData,
@@ -81,10 +89,6 @@ export function getPageMetadata(view: string): SEOMetadata {
           : entity
       )
     };
-  }
-  // Use the new share artwork only on the homepage.
-  if (view === 'home') {
-    return { ...meta, ogImage: 'https://www.burgerfilms.com.br/burger-films-capa-cinema.jpg', ogImageWidth: 1200, ogImageHeight: 630, ogImageAlt: 'Logo da Burger Films e o hambúrguer Casino Black Jack em uma moldura de película de cinema' };
   }
   return meta;
 }

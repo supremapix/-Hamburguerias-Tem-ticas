@@ -25,7 +25,7 @@ export default function ShareButton() {
   const shareUrl = typeof window !== 'undefined' ? window.location.href : 'https://www.burgerfilms.com.br';
   const shareTitle = 'Burger Films | Hamburgueria em Penha perto do Beto Carrero';
   const shareDescription = 'Conheça a Burger Films, hamburgueria temática em Penha SC pertinho do Beto Carrero World! Rodízio de mini burgers, hambúrguer artesanal e pizzas para toda a família.';
-  const shareImage = 'https://img.supremasite.com.br/burguer/img-og.webp';
+  const shareImage = 'https://www.burgerfilms.com.br/burger-films-capa-cinema.jpg';
 
   // Monitor scroll to match the BackToTop button's behavior (appear after 400px of scrolling)
   useEffect(() => {
@@ -255,16 +255,34 @@ export default function ShareButton() {
               )}
             </AnimatePresence>
 
-            {/* Float Core Trigger Button */}
-            <button
+            {/* Float Core Trigger Button with JS Levitation & Magnetic Pull */}
+            <motion.button
+              type="button"
+              data-float-btn="true"
+              aria-label={isOpen ? 'Fechar painel de compartilhamento' : 'Compartilhar página'}
               onClick={() => setIsOpen(!isOpen)}
               onMouseEnter={() => setIsHovered(true)}
               onMouseLeave={() => setIsHovered(false)}
-              className="w-14 h-14 rounded-full bg-bf-black text-bf-yellow border-2 border-bf-yellow flex items-center justify-center cursor-pointer shadow-lg active:scale-92 transition-all group focus:outline-none select-none relative overflow-hidden"
+              animate={
+                isOpen
+                  ? { y: 0, rotate: 0 }
+                  : isHovered
+                    ? { y: -4, scale: 1.06 }
+                    : { y: [0, -5, 0] }
+              }
+              transition={
+                isHovered || isOpen
+                  ? { type: 'spring', stiffness: 320, damping: 18 }
+                  : { duration: 3.8, repeat: Infinity, ease: 'easeInOut', delay: 0.4 }
+              }
+              whileTap={{ scale: 0.9 }}
+              className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-bf-black text-bf-yellow border-2 border-bf-yellow flex items-center justify-center cursor-pointer shadow-lg transition-shadow group focus:outline-none focus-visible:ring-2 focus-visible:ring-bf-yellow select-none relative overflow-hidden"
               style={{
                 backgroundImage: `radial-gradient(circle, rgba(255,255,255,0.04) 1.2px, transparent 1.2px)`,
                 backgroundSize: '4px 4px',
-                boxShadow: (isHovered || isOpen) ? '0 0 20px rgba(255, 193, 7, 0.5)' : '',
+                boxShadow: (isHovered || isOpen)
+                  ? '0 0 24px rgba(255, 184, 0, 0.65), 0 8px 20px rgba(0,0,0,0.45)'
+                  : '0 8px 18px rgba(0,0,0,0.38)',
               }}
             >
               <motion.div
@@ -273,7 +291,7 @@ export default function ShareButton() {
               >
                 {isOpen ? <X className="w-5 h-5 stroke-[3px]" /> : <Share2 className="w-5 h-5 stroke-[3px]" />}
               </motion.div>
-            </button>
+            </motion.button>
           </motion.div>
         </div>
       )}
