@@ -1,4 +1,62 @@
 export const NEW_BLOG_POSTS = [
+{
+  "id": "fantasy-night-baile-de-mascaras-penha",
+  "slug": "fantasy-night-baile-de-mascaras-em-penha",
+  "title": "Fantasy Night em Penha: o primeiro baile de máscaras da cidade",
+  "category": "Novidades",
+  "excerpt": "A Burger Films anunciou a Fantasy Night, primeiro baile de máscaras de Penha, em parceria com o Pacífico Bar. Veja o que já foi divulgado e como acompanhar os ingressos.",
+  "image": "https://img.burgerfilms.com.br/casino-black-jack-double-burger.jpg",
+  "imageAlt": "Foto real do Casino Black Jack, hambúrguer do cardápio da Burger Films em Penha",
+  "imageCaption": "Foto do cardápio da Burger Films — Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045, Penha–SC · WhatsApp (47) 99215-5989.",
+  "imageWidth": 1024,
+  "imageHeight": 1024,
+  "date": "9 de dezembro de 2026",
+  "dateIso": "2026-12-09",
+  "author": "Equipe Burger Films",
+  "readTime": "3 min de leitura",
+  "content": [
+    "Penha vai ganhar uma noite diferente: a Burger Films anunciou no Instagram oficial (@burgerfilms_) a Fantasy Night, apresentada como o primeiro baile de máscaras da cidade, em parceria com o Pacífico Bar. A proposta é uma noite de mistério, fantasia, flashback e muita música — no clima de cinema que já é a marca da casa.",
+    "No dia 2 de dezembro de 2026, o perfil oficial liberou o primeiro lote promocional de ingressos. Como lotes, valores e condições podem mudar, esta matéria registra o que foi anunciado; para garantir o seu, confira sempre a publicação mais recente no Instagram oficial ou chame no WhatsApp (47) 99215-5989."
+  ],
+  "sections": [
+    [
+      "O que é a Fantasy Night",
+      "É o baile de máscaras anunciado pela Burger Films em parceria com o Pacífico Bar, depois do sucesso do Halloween feito pelas duas casas. A divulgação promete uma experiência nova em Penha: elegância, fantasia e segredos, com trilha de flashback para dançar a noite toda."
+    ],
+    [
+      "Como acompanhar ingressos e novidades",
+      "O primeiro lote promocional foi liberado em 2 de dezembro de 2026 pelo Instagram @burgerfilms_. Novos lotes, data, local e regras de entrada são confirmados nos canais oficiais — não compre de terceiros sem conferir. Quem estiver em Penha para o Beto Carrero pode aproveitar e conhecer as duas unidades: Av. Alfredo Brunetti, 631, na Armação, e Av. Eugênio Krause, 3045, abertas das 18h às 23h30."
+    ],
+    [
+      "Perguntas frequentes",
+      "A Fantasy Night já tem ingressos à venda? Sim: o primeiro lote promocional foi liberado em 2 de dezembro de 2026 no Instagram oficial @burgerfilms_; confira lá os lotes vigentes. Quem organiza? A Burger Films em parceria com o Pacífico Bar. Onde confirmo data e local? Nos canais oficiais da Burger Films (Instagram e WhatsApp (47) 99215-5989), pois a programação pode mudar."
+    ]
+  ],
+  "faq": [
+    [
+      "A Fantasy Night já tem ingressos à venda?",
+      "Sim. O primeiro lote promocional foi liberado em 2 de dezembro de 2026 no Instagram oficial @burgerfilms_; confira lá os lotes e condições vigentes."
+    ],
+    [
+      "Quem organiza a Fantasy Night em Penha?",
+      "A Burger Films, em parceria com o Pacífico Bar. É apresentado como o primeiro baile de máscaras de Penha."
+    ],
+    [
+      "Onde confirmo data, local e regras da Fantasy Night?",
+      "Nos canais oficiais da Burger Films: Instagram @burgerfilms_ e WhatsApp (47) 99215-5989."
+    ]
+  ],
+  "links": [
+    [
+      "Anúncio oficial no Instagram da Burger Films",
+      "https://www.instagram.com/p/DgdeT9zAeyU/"
+    ],
+    [
+      "Instagram oficial @burgerfilms_",
+      "https://www.instagram.com/burgerfilms_/"
+    ]
+  ]
+},
   {
     "id": "depois-beto-carrero-roteiro-armacao",
     "slug": "depois-do-beto-carrero-roteiro-trapiche-armacao",
