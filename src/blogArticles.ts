@@ -1,5 +1,95 @@
 export const NEW_BLOG_POSTS = [
 {
+ "id": "rodizio-mini-hamburgueres-penha",
+ "slug": "rodizio-de-mini-hamburgueres-em-penha",
+ "title": "Rodízio de mini hambúrgueres em Penha: como funciona na Burger Films",
+ "category": "Dicas",
+ "excerpt": "Procurando rodízio de mini hambúrguer em Penha? Veja como funciona a experiência na Burger Films, hamburgueria temática de cinema perto do Beto Carrero, com mini burgers doces e salgados.",
+ "image": "/blog-capas/rodizio-de-mini-hamburgueres-em-penha.svg",
+ "imageAlt": "Tábua de rodízio com mini hambúrgueres artesanais doces e salgados, batatas fritas e milk-shakes em hamburgueria temática de cinema em Penha",
+ "imageCaption": "Burger Films — Av. Alfredo Brunetti, 631 (Armação) e Av. Eugênio Krause, 3045, Penha–SC · WhatsApp (47) 99215-5989.",
+ "imageWidth": 1200,
+ "imageHeight": 900,
+ "date": "12 de dezembro de 2026",
+ "dateIso": "2026-12-12",
+ "author": "Equipe Burger Films",
+ "readTime": "4 min de leitura",
+ "content": [
+  "Resposta direta: o rodízio de mini hambúrgueres da Burger Films, em Penha–SC, é a experiência para provar vários sabores em uma noite só — mini burgers salgados e doces servidos em sequência, em hamburgueria temática de cinema perto do Beto Carrero. Segundo os canais oficiais da casa, o rodízio acontece de domingo a quinta, exceto quarta; confirme o dia, a unidade e as condições vigentes no WhatsApp (47) 99215-5989 ou no Instagram @burgerfilms_ antes de ir, porque a programação pode mudar.",
+  "A ideia nasceu para quem fica na dúvida diante do cardápio: em vez de escolher um único hambúrguer, você experimenta versões mini de diferentes combinações e descobre seus favoritos. É um programa que combina com famílias que saíram do Beto Carrero, grupos de amigos e quem está de passagem por Penha querendo uma noite temática completa."
+ ],
+ "sections": [
+  [
+   "1. Como funciona o rodízio de mini burgers",
+   "No rodízio, os mini hambúrgueres chegam à mesa em rodadas, em tamanhos pensados para provar vários sabores sem pesar. Há opções salgadas clássicas e versões doces para fechar a experiência. Acompanhe com batatas, porções e bebidas do cardápio, conforme a disponibilidade do dia. Valores, inclusões e regras do rodízio são confirmados nos canais oficiais — nesta página não publicamos preço para não correr o risco de informação desatualizada."
+  ],
+  [
+   "2. Para quem o rodízio vale mais a pena",
+   "Vale para quem quer variedade: crianças que comem pouco de cada sabor, adultos indecisos entre os combos do cardápio e grupos em que cada um prefere um estilo. Também é uma boa pedida depois de um dia de parque, quando a fome é grande e a vontade é de experimentar de tudo um pouco em um ambiente temático de cinema."
+  ],
+  [
+   "3. Dias, horários e como confirmar",
+   "A Burger Films abre das 18h às 23h30, com duas unidades na Armação, em Penha–SC: Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045. O rodízio de mini burgers, segundo os canais oficiais, acontece de domingo a quinta, exceto quarta. Como dias e unidades podem variar em feriados e programações especiais, confirme antes pelo WhatsApp (47) 99215-5989. Para grupos, vale chamar com antecedência e confirmar disponibilidade de mesa."
+  ],
+  [
+   "4. Rodízio ou cardápio à la carte: como escolher",
+   "Se a ideia é provar muitos sabores e transformar o jantar em programa, o rodízio costuma ser a melhor escolha. Se você já tem um combo favorito do cardápio ou prefere pizza, porções e sobremesas específicas, o à la carte atende melhor. Nos dois casos, o ambiente temático de cinema e a agenda com presença de personagens, em dias de programação, fazem parte da experiência — sempre de forma genérica nesta página, com detalhes vigentes nos canais oficiais."
+  ],
+  [
+   "Outras pessoas pesquisaram",
+   "Quem busca rodízio em Penha também procura: hamburgueria perto do Beto Carrero (as duas unidades ficam na Armação, em Penha–SC); onde comer em Penha à noite (jantar temático, pizza ou pub com música ao vivo); restaurante com presença de personagens em Penha (agenda genérica, confirme nos canais oficiais); e delivery de hambúrguer em Penha (WhatsApp (47) 99215-5989, confirme o atendimento do seu bairro)."
+  ],
+  [
+   "Perguntas frequentes",
+   "Onde tem rodízio de mini hambúrguer em Penha? Na Burger Films, hamburgueria temática de cinema com unidades na Av. Alfredo Brunetti, 631 e na Av. Eugênio Krause, 3045, na Armação. Em quais dias acontece? Segundo os canais oficiais, de domingo a quinta, exceto quarta; confirme antes de ir. Qual o horário? Das 18h às 23h30. Tem mini burger doce? Sim, a experiência inclui versões doces e salgadas. Precisa reservar? Para grupos, chame no WhatsApp (47) 99215-5989."
+  ]
+ ],
+ "faq": [
+  [
+   "Onde tem rodízio de mini hambúrgueres em Penha?",
+   "Na Burger Films, hamburgueria temática de cinema em Penha–SC, com unidades na Av. Alfredo Brunetti, 631 (Armação) e na Av. Eugênio Krause, 3045."
+  ],
+  [
+   "Em quais dias acontece o rodízio de mini burgers?",
+   "Segundo os canais oficiais da Burger Films, de domingo a quinta, exceto quarta. Confirme o dia e a unidade no WhatsApp (47) 99215-5989 antes de ir."
+  ],
+  [
+   "O rodízio tem mini hambúrgueres doces e salgados?",
+   "Sim. A experiência do rodízio de mini burgers inclui versões salgadas e doces, para provar vários sabores na mesma noite."
+  ],
+  [
+   "Qual é o horário da Burger Films?",
+   "Das 18h às 23h30. Confira o dia de funcionamento de cada unidade nos canais oficiais."
+  ]
+ ],
+ "links": [
+  [
+   "Unidade Alfredo Brunetti, 631 — Armação",
+   "/unidade-alfredo"
+  ],
+  [
+   "Unidade Eugênio Krause, 3045",
+   "/unidade-eugenio"
+  ],
+  [
+   "Onde comer em Penha à noite depois do Beto Carrero",
+   "/blog/onde-comer-em-penha-a-noite-depois-do-beto-carrero"
+  ],
+  [
+   "Guia do Beto Carrero e Burger Films em Penha",
+   "/guia-beto-carrero"
+  ],
+  [
+   "Blog da Burger Films",
+   "/blog"
+  ],
+  [
+   "Instagram oficial @burgerfilms_",
+   "https://www.instagram.com/burgerfilms_/"
+  ]
+ ]
+},
+{
  "id": "onde-comer-penha-noite-beto-carrero",
  "slug": "onde-comer-em-penha-a-noite-depois-do-beto-carrero",
  "title": "Onde comer em Penha à noite depois do Beto Carrero",
