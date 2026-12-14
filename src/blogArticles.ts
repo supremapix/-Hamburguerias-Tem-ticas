@@ -1,5 +1,103 @@
 export const NEW_BLOG_POSTS = [
 {
+ "id": "hamburgueria-tematica-penha-primeira-visita",
+ "slug": "hamburgueria-tematica-em-penha-primeira-visita",
+ "title": "Hamburgueria temática em Penha: o que esperar na primeira visita à Burger Films",
+ "category": "Dicas",
+ "excerpt": "Procurando hamburgueria em Penha? Veja o que esperar na primeira visita à Burger Films, hamburgueria temática de cinema perto do Beto Carrero, com duas unidades na Armação, presença de personagens e delivery.",
+ "image": "/blog-capas/hamburgueria-tematica-em-penha-primeira-visita.svg",
+ "imageAlt": "Família chegando pela primeira vez a uma hamburgueria temática de cinema em Penha, com hambúrgueres artesanais, batatas fritas e milk-shakes na mesa",
+ "imageCaption": "Burger Films — Av. Alfredo Brunetti, 631 (Armação) e Av. Eugênio Krause, 3045, Penha–SC · WhatsApp (47) 99215-5989.",
+ "imageWidth": 1200,
+ "imageHeight": 900,
+ "date": "14 de dezembro de 2026",
+ "dateIso": "2026-12-14",
+ "author": "Equipe Burger Films",
+ "readTime": "4 min de leitura",
+ "content": [
+  "Resposta direta: quem procura uma hamburgueria em Penha e ainda não conhece a Burger Films encontra uma hamburgueria temática de cinema perto do Beto Carrero, com duas unidades na Armação — Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045 — abertas das 18h às 23h30, com cardápio de hambúrgueres artesanais, pizzas, porções, sobremesas e delivery. Nos canais oficiais, a casa reforçou o convite para quem sempre passa na frente e nunca entrou: a ideia é sair da curiosidade e viver a experiência completa, do ambiente temático ao lanche.",
+  "A primeira visita costuma surpreender pelo clima: decoração inspirada no cinema, mesa posta para a família e, em dias de programação, presença de personagens — sempre de forma genérica nesta página, com os detalhes vigentes confirmados no Instagram @burgerfilms_ e no WhatsApp (47) 99215-5989. É o programa que fecha o dia de quem saiu do Beto Carrero ou de quem mora em Penha e quer um jantar diferente sem sair da cidade."
+ ],
+ "sections": [
+  [
+   "1. O que você encontra ao entrar",
+   "Ambiente temático de cinema, atendimento para famílias e grupos e um cardápio pensado para todos os gostos: hambúrgueres artesanais, opções para dividir, pizzas, porções, drinks, milk-shakes e sobremesas. Para quem quer provar vários sabores, o rodízio de mini hambúrgueres doces e salgados é uma das experiências mais procuradas da casa — confira dias e condições nos canais oficiais antes de ir."
+  ],
+  [
+   "2. Qual unidade escolher na primeira visita",
+   "As duas unidades ficam na Armação, em Penha–SC. A da Av. Alfredo Brunetti, 631 é a referência da agenda com presença de personagens em dias de programação. A da Av. Eugênio Krause, 3045 funciona como pub, com programação genérica que pode incluir música ao vivo e noites temáticas, sempre confirmadas nos canais oficiais. Na dúvida, chame no WhatsApp (47) 99215-5989 e confirme qual unidade está com a programação que você procura."
+  ],
+  [
+   "3. Como planejar: horário, grupos e delivery",
+   "A Burger Films abre das 18h às 23h30; confira o dia de funcionamento de cada unidade antes de sair de casa. Para grupos e aniversários, vale chamar com antecedência no WhatsApp. Prefere ficar em casa? A casa também trabalha com delivery em Penha — confirme o atendimento do seu bairro pelo mesmo WhatsApp. Valores e disponibilidade do cardápio são confirmados nos canais oficiais, por isso esta página não publica preços."
+  ],
+  [
+   "4. Depois do Beto Carrero: o roteiro da noite",
+   "Quem visita o parque costuma procurar onde comer em Penha à noite sem complicação. O roteiro clássico é sair do Beto Carrero, descansar na hospedagem e fechar a noite com um jantar temático na Armação. Como as unidades ficam perto do parque, dá para aproveitar a noite inteira sem deslocamentos longos — e ainda acompanhar as novidades da casa no Instagram @burgerfilms_."
+  ],
+  [
+   "Outras pessoas pesquisaram",
+   "Quem busca hamburgueria em Penha também procura: hamburgueria perto do Beto Carrero (duas unidades na Armação); rodízio de mini hambúrgueres em Penha (doces e salgados, confirme os dias); onde comer em Penha à noite depois do Beto Carrero (jantar temático, pizza ou pub com música ao vivo); restaurante com presença de personagens em Penha (agenda genérica, confirme nos canais oficiais); e delivery de hambúrguer em Penha (WhatsApp (47) 99215-5989)."
+  ],
+  [
+   "Perguntas frequentes",
+   "Onde fica a Burger Films? Na Av. Alfredo Brunetti, 631 (Armação) e na Av. Eugênio Krause, 3045, em Penha–SC. Qual o horário? Das 18h às 23h30, conferindo o dia de cada unidade. Tem presença de personagens? Em dias de programação, sim, de forma genérica nesta página; confirme nos canais oficiais. Tem delivery? Sim, confirme o atendimento do seu bairro no WhatsApp (47) 99215-5989. Fica perto do Beto Carrero? Sim, as unidades ficam na Armação, em Penha–SC."
+  ]
+ ],
+ "faq": [
+  [
+   "Onde tem hamburgueria temática em Penha?",
+   "Na Burger Films, hamburgueria temática de cinema com unidades na Av. Alfredo Brunetti, 631 (Armação) e na Av. Eugênio Krause, 3045, em Penha–SC, perto do Beto Carrero."
+  ],
+  [
+   "Qual é o horário da Burger Films?",
+   "Das 18h às 23h30. Confira o dia de funcionamento de cada unidade nos canais oficiais ou no WhatsApp (47) 99215-5989."
+  ],
+  [
+   "A Burger Films tem presença de personagens?",
+   "Em dias de programação, sim. A agenda é divulgada de forma genérica nesta página; confirme os detalhes vigentes no Instagram @burgerfilms_ ou no WhatsApp."
+  ],
+  [
+   "A Burger Films faz delivery em Penha?",
+   "Sim. Confirme o atendimento do seu bairro e faça seu pedido pelo WhatsApp (47) 99215-5989."
+  ]
+ ],
+ "links": [
+  [
+   "Unidade Alfredo Brunetti, 631 — Armação",
+   "/unidade-alfredo"
+  ],
+  [
+   "Unidade Eugênio Krause, 3045",
+   "/unidade-eugenio"
+  ],
+  [
+   "Rodízio de mini hambúrgueres em Penha",
+   "/blog/rodizio-de-mini-hamburgueres-em-penha"
+  ],
+  [
+   "Onde comer em Penha à noite depois do Beto Carrero",
+   "/blog/onde-comer-em-penha-a-noite-depois-do-beto-carrero"
+  ],
+  [
+   "Guia do Beto Carrero e Burger Films em Penha",
+   "/guia-beto-carrero"
+  ],
+  [
+   "Blog da Burger Films",
+   "/blog"
+  ],
+  [
+   "Novidade no Instagram @burgerfilms_",
+   "https://www.instagram.com/reel/Dg6KqTVAgtF/"
+  ],
+  [
+   "Instagram oficial @burgerfilms_",
+   "https://www.instagram.com/burgerfilms_/"
+  ]
+ ]
+},
+{
  "id": "rodizio-mini-hamburgueres-penha",
  "slug": "rodizio-de-mini-hamburgueres-em-penha",
  "title": "Rodízio de mini hambúrgueres em Penha: como funciona na Burger Films",
