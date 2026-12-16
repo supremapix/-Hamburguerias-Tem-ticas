@@ -4,6 +4,7 @@ import { HelmetProvider } from 'react-helmet-async';
 import Header from './components/Header';
 import MobileMenu from './components/MobileMenu';
 import Hero from './components/Hero';
+import HolidayHours from './components/HolidayHours';
 import TravelGuidePage from './components/pages/TravelGuide';
 import { TRAVEL_HUB, getTravelGuide } from './travelGuides';
 import AgendaSection from './components/AgendaSection';
@@ -156,6 +157,7 @@ export default function App() {
               >
                 {/* Hero Section */}
                 <Hero />
+                <HolidayHours menuOpen={isMobileMenuOpen} />
 
                 {/* Menu listing section */}
                 <MenuSection />
