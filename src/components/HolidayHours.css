@@ -12,7 +12,7 @@
   border:1px solid #d9983a; border-radius:1.25rem; box-shadow:0 24px 90px #120b09c9,0 0 0 1px #8a3c2966;
   overflow:auto; overscroll-behavior:contain;
 }
-.bf-holiday-dialog[open] { animation:bf-holiday-in .48s cubic-bezier(.2,.8,.2,1) both; }
+.bf-holiday-dialog[open] { animation:bf-holiday-in .38s cubic-bezier(.2,.8,.2,1) both, bf-holiday-shake .48s ease-in-out .38s forwards; }
 .bf-holiday-dialog::backdrop { background:#130b08d6; backdrop-filter:blur(6px); }
 html:has(.bf-holiday-dialog[open]) { overflow:hidden; }
 .bf-holiday-panel { position:relative; }
@@ -59,6 +59,13 @@ html:has(.bf-holiday-dialog[open]) { overflow:hidden; }
 .bf-holiday-strip :where(a,button):focus-visible { outline:2px solid #fff1ad; outline-offset:3px; }
 @keyframes bf-holiday-in { from { opacity:0; transform:translateY(14px) scale(.975); } to { opacity:1; transform:none; } }
 @keyframes bf-holiday-mascot-in { from { opacity:0; transform:translate(18px,12px) rotate(6deg); } to { opacity:1; transform:none; } }
+@keyframes bf-holiday-shake {
+  0%, 100% { transform:none; }
+  18% { transform:translateX(-5px) rotate(-.6deg); }
+  38% { transform:translateX(5px) rotate(.6deg); }
+  60% { transform:translateX(-3px) rotate(-.35deg); }
+  79% { transform:translateX(2px) rotate(.2deg); }
+}
 @keyframes bf-holiday-light { from { background-position:0,0,0,0,100%; opacity:.26; } to { background-position:0,0,0,0,0; opacity:.56; } }
 @media (max-width:510px) {
   .bf-holiday-scene { padding:2.75rem .86rem .95rem; gap:.32rem; }

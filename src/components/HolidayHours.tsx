@@ -49,11 +49,11 @@ export default function HolidayHours({ menuOpen }: { menuOpen: boolean }) {
   }, [active]);
 
   useEffect(() => {
-    if (!active || menuOpen || seen() || window.location.hash) return;
+    if (!active || menuOpen || seen()) return;
     const timer = window.setTimeout(() => {
-      if (document.hidden || window.location.hash || window.scrollY > 96 || document.activeElement !== document.body) return;
+      if (document.hidden || document.activeElement?.matches('input, textarea, select, [contenteditable="true"]')) return;
       show(false);
-    }, 5400);
+    }, 5000);
     return () => window.clearTimeout(timer);
   }, [active, menuOpen]);
 
