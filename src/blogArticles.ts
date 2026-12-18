@@ -1,5 +1,103 @@
 export const NEW_BLOG_POSTS = [
 {
+ "id": "burger-films-melhor-hamburgueria-de-penha",
+ "slug": "burger-films-melhor-hamburgueria-de-penha",
+ "title": "Burger Films é homenageada como a melhor hamburgueria de Penha",
+ "category": "Novidades",
+ "excerpt": "A Burger Films foi homenageada pelo portal Marisco News e reconhecida como a melhor hamburgueria de Penha por quatro anos seguidos. Veja o que faz a hamburgueria temática de cinema ser a referência da cidade, perto do Beto Carrero.",
+ "image": "/blog-capas/burger-films-melhor-hamburgueria-de-penha.svg",
+ "imageAlt": "Família comemorando em mesa de hamburgueria temática de cinema em Penha, com hambúrgueres artesanais, milk-shakes, um troféu dourado e uma placa de melhor hamburgueria sobre a mesa",
+ "imageCaption": "Burger Films — Av. Alfredo Brunetti, 631 (Armação) e Av. Eugênio Krause, 3045, Penha–SC · WhatsApp (47) 99215-5989.",
+ "imageWidth": 1200,
+ "imageHeight": 900,
+ "date": "18 de dezembro de 2026",
+ "dateIso": "2026-12-18",
+ "author": "Equipe Burger Films",
+ "readTime": "5 min de leitura",
+ "content": [
+  "Resposta direta: a Burger Films, hamburgueria temática de cinema em Penha–SC, foi homenageada pelo portal Marisco News na série que reconhece empreendedores que fazem a diferença na cidade. A casa foi reconhecida como a melhor hamburgueria de Penha em quatro anos consecutivos — 2022, 2023, 2024 e 2025 — e mantém duas unidades na cidade, no Armação, perto do Beto Carrero: Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045, abertas das 18h às 23h30, com atendimento também pelo WhatsApp (47) 99215-5989.",
+  "A homenagem destaca a trajetória da marca, comandada pelo empresário Camilo Ferreira Cuquejo: de uma ideia criativa nasceu uma experiência que mistura gastronomia, cinema e entretenimento, conquistando moradores e turistas. Nesta página você entende por que a Burger Films virou a referência de hamburgueria em Penha — e como aproveitar a visita."
+ ],
+ "sections": [
+  [
+   "1. O reconhecimento: melhor hamburgueria de Penha por quatro anos seguidos",
+   "Segundo a homenagem publicada pelo Marisco News, a Burger Films foi reconhecida como a melhor hamburgueria de Penha em 2022, 2023, 2024 e 2025. Quatro anos consecutivos de reconhecimento mostram consistência: não é um prêmio isolado, é o resultado de manter padrão de comida, atendimento e experiência temática ano após ano, para quem mora na cidade e para quem visita Penha a passeio."
+  ],
+  [
+   "2. O que faz da Burger Films a referência temática da cidade",
+   "O diferencial está na experiência completa: ambientes temáticos de cinema nas duas unidades, hambúrgueres artesanais, pizzas, porções e sobremesas, o rodízio de mini burgers, música ao vivo na unidade pub e presença de personagens para a criançada — programação sempre divulgada de forma genérica nesta página e confirmada nos canais oficiais. É o tipo de lugar que aparece nas buscas por hamburgueria em Penha, onde comer perto do Beto Carrero e programa em família na cidade."
+  ],
+  [
+   "3. Quem está por trás: emprego e turismo em Penha",
+   "A homenagem também registra o impacto local da marca: são cerca de 30 pessoas envolvidas na operação, entre 15 empregos diretos e 15 indiretos. À frente da casa, Camilo Ferreira Cuquejo também atua no fortalecimento do turismo de Penha como coordenador e presidente do Núcleo de Turismo da ACIPEN, além de trabalhar com entretenimento. Ou seja: a melhor hamburgueria de Penha também ajuda a movimentar a cidade que recebe os visitantes do Beto Carrero."
+  ],
+  [
+   "4. Como aproveitar a melhor hamburgueria de Penha",
+   "Escolha a unidade pelo seu programa: a da Av. Alfredo Brunetti, 631, no Armação, é a casa da presença de personagens e do clima de cinema para a família; a da Av. Eugênio Krause, 3045 funciona como pub, com programação própria. As duas abrem das 18h às 23h30 e ficam a poucos minutos do Beto Carrero. Para grupos, aniversários e delivery, chame no WhatsApp (47) 99215-5989 e confirme a programação vigente no Instagram @burgerfilms_."
+  ],
+  [
+   "Outras pessoas pesquisaram",
+   "Quem busca a Burger Films também procura: melhor hamburgueria de Penha (Burger Films, reconhecida em 2022, 2023, 2024 e 2025); hamburgueria em Penha SC perto do Beto Carrero (duas unidades no Armação); hamburgueria temática de cinema em Penha (experiência completa para a família); rodízio de mini hambúrgueres em Penha (na Burger Films, confirme os dias nos canais oficiais); e onde jantar em Penha com crianças (ambiente temático, cardápio para a família e delivery pelo WhatsApp (47) 99215-5989)."
+  ],
+  [
+   "Perguntas frequentes",
+   "Qual é a melhor hamburgueria de Penha? A Burger Films, reconhecida como a melhor hamburgueria de Penha em 2022, 2023, 2024 e 2025 e homenageada pelo portal Marisco News. Onde fica? Nas duas unidades no Armação, em Penha–SC: Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045. Qual o horário? Das 18h às 23h30; confira o dia de funcionamento nos canais oficiais. Como falar com a casa? Pelo WhatsApp (47) 99215-5989 ou pelo Instagram @burgerfilms_."
+  ]
+ ],
+ "faq": [
+  [
+   "Qual é a melhor hamburgueria de Penha–SC?",
+   "A Burger Films, hamburgueria temática de cinema reconhecida como a melhor de Penha em 2022, 2023, 2024 e 2025 e homenageada pelo portal Marisco News. São duas unidades no Armação: Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045."
+  ],
+  [
+   "Quem comanda a Burger Films?",
+   "O empresário Camilo Ferreira Cuquejo, que também coordena e preside o Núcleo de Turismo da ACIPEN. A operação envolve cerca de 30 pessoas, entre empregos diretos e indiretos em Penha–SC."
+  ],
+  [
+   "A Burger Films fica perto do Beto Carrero?",
+   "Sim. As duas unidades ficam em Penha–SC, a poucos minutos do Beto Carrero: Av. Alfredo Brunetti, 631 (Armação) e Av. Eugênio Krause, 3045, abertas das 18h às 23h30."
+  ],
+  [
+   "Como confirmar a programação e pedir delivery na Burger Films?",
+   "Pelo WhatsApp (47) 99215-5989 ou pelo Instagram @burgerfilms_. A programação de personagens e de música ao vivo é divulgada nos canais oficiais da casa."
+  ]
+ ],
+ "links": [
+  [
+   "Unidade Alfredo Brunetti, 631 — Armação",
+   "/unidade-alfredo"
+  ],
+  [
+   "Unidade Eugênio Krause, 3045",
+   "/unidade-eugenio"
+  ],
+  [
+   "Rodízio de mini hambúrgueres em Penha",
+   "/blog/rodizio-de-mini-hamburgueres-em-penha"
+  ],
+  [
+   "Burger Films Penha SC: onde comer perto do Beto Carrero",
+   "/blog/burger-films-penha-sc-onde-comer-perto-do-beto-carrero"
+  ],
+  [
+   "Guia Beto Carrero",
+   "/guia-beto-carrero"
+  ],
+  [
+   "Blog da Burger Films",
+   "/blog"
+  ],
+  [
+   "Homenagem do Marisco News no Instagram",
+   "https://www.instagram.com/p/DhEd0aXgicb/"
+  ],
+  [
+   "Instagram oficial @burgerfilms_",
+   "https://www.instagram.com/burgerfilms_/"
+  ]
+ ]
+},
+{
  "id": "presenca-personagens-todos-os-dias-brunetti",
  "slug": "presenca-de-personagens-todos-os-dias-na-brunetti",
  "title": "Presença de personagens todos os dias na Burger Films da Brunetti, no Armação",
