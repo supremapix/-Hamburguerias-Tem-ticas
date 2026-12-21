@@ -1,5 +1,197 @@
 export const NEW_BLOG_POSTS = [
 {
+ "id": "onde-jantar-penha-criancas-beto-carrero",
+ "slug": "onde-jantar-em-penha-com-criancas-perto-do-beto-carrero",
+ "title": "Onde jantar em Penha com crianças perto do Beto Carrero: o guia da família",
+ "category": "Guias",
+ "excerpt": "Saindo do Beto Carrero com as crianças cansadas e com fome? Veja como escolher onde jantar em Penha: ambiente temático de cinema, presença de personagens, cardápio para a família e duas unidades no Armação, das 18h às 23h30.",
+ "image": "/blog-capas/onde-jantar-em-penha-com-criancas-perto-do-beto-carrero.svg",
+ "imageAlt": "Família com duas crianças chegando ao entardecer a uma hamburgueria temática de cinema em Penha, com rolo de filme iluminado na fachada, pôsteres de cinema e mesas com hambúrgueres",
+ "imageCaption": "Burger Films — Av. Alfredo Brunetti, 631 (Armação) e Av. Eugênio Krause, 3045, Penha–SC · WhatsApp (47) 99215-5989.",
+ "imageWidth": 1200,
+ "imageHeight": 900,
+ "date": "21 de dezembro de 2026",
+ "dateIso": "2026-12-21",
+ "author": "Equipe Burger Films",
+ "readTime": "5 min de leitura",
+ "content": [
+  "Resposta direta: para jantar em Penha com crianças perto do Beto Carrero, a escolha mais completa é uma hamburgueria temática pensada para a família. A Burger Films, hamburgueria temática de cinema em Penha–SC, tem duas unidades no Armação, a poucos minutos do parque — Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045 — abertas das 18h às 23h30, com hambúrgueres artesanais, rodízio de mini burgers, presença de personagens e atendimento pelo WhatsApp (47) 99215-5989.",
+  "Depois de um dia inteiro de parque, a criança não quer só comer: ela quer continuar no clima da diversão, e os pais querem sentar, relaxar e resolver o jantar sem complicação. Este guia mostra como planejar esse jantar — que unidade escolher, o que pedir e como confirmar a programação do dia nos canais oficiais."
+ ],
+ "sections": [
+  [
+   "1. Por que o jantar temático funciona depois do parque",
+   "No fim do dia no Beto Carrero, o programa que mantém a energia da criançada é o que mistura comida e experiência. Na Burger Films, a decoração de cinema, os cenários para fotos e a presença de personagens transformam o jantar na continuação do passeio — não numa pausa sem graça entre o parque e a hospedagem. É por isso que a casa aparece nas buscas por onde jantar em Penha com crianças e onde comer perto do Beto Carrero."
+  ],
+  [
+   "2. Qual unidade escolher com crianças",
+   "A unidade da Av. Alfredo Brunetti, 631, no Armação, concentra a agenda com presença de personagens e é a queridinha das famílias com crianças pequenas. A unidade da Av. Eugênio Krause, 3045 funciona como pub, com programação própria e clima mais descontraído para famílias com crianças maiores e grupos. As duas ficam no Armação, a poucos minutos do parque, e abrem das 18h às 23h30 — confira o dia de funcionamento de cada uma nos canais oficiais antes de sair."
+  ],
+  [
+   "3. O que pedir para a família",
+   "Para grupos e famílias, o rodízio de mini burgers — doces e salgados — resolve a mesa: cada um prova vários sabores e a criançada escolhe os favoritos. Confirme os dias do rodízio nos canais oficiais, porque a programação varia. O cardápio também tem hambúrgueres artesanais, porções, pizzas e milk-shakes, com opções para dividir e para quem prefere um lanche individual."
+  ],
+  [
+   "4. Como planejar sem perder tempo",
+   "Saia do parque direto para o jantar: o horário de abertura, às 18h, combina com o fim do dia no Beto Carrero. Em dias de movimento, chame antes no WhatsApp (47) 99215-5989 para confirmar a programação vigente, a unidade aberta e a melhor forma de atender seu grupo. A programação de personagens é divulgada de forma genérica nesta página; os detalhes do dia ficam sempre no Instagram @burgerfilms_ e no WhatsApp."
+  ],
+  [
+   "Outras pessoas pesquisaram",
+   "Quem busca onde jantar em Penha com crianças também procura: hamburgueria em Penha SC perto do Beto Carrero (duas unidades da Burger Films no Armação); onde comer em Penha à noite depois do Beto Carrero (jantar temático das 18h às 23h30); hamburgueria temática de cinema em Penha (cenários, fotos e presença de personagens); rodízio de mini hambúrgueres em Penha (confirme os dias nos canais oficiais); e melhor hamburgueria de Penha (Burger Films, reconhecida em 2022, 2023, 2024 e 2025)."
+  ],
+  [
+   "Perguntas frequentes",
+   "Onde jantar em Penha com crianças perto do Beto Carrero? Na Burger Films, hamburgueria temática de cinema com duas unidades no Armação. Qual o horário? Das 18h às 23h30, conferindo o dia de cada unidade nos canais oficiais. Tem presença de personagens? Sim, em dias de agenda, de forma genérica nesta página; confirme a programação vigente no Instagram @burgerfilms_ ou no WhatsApp (47) 99215-5989."
+  ]
+ ],
+ "faq": [
+  [
+   "Onde jantar em Penha com crianças perto do Beto Carrero?",
+   "Na Burger Films, hamburgueria temática de cinema em Penha–SC, com duas unidades no Armação, a poucos minutos do parque: Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045, das 18h às 23h30."
+  ],
+  [
+   "A Burger Films tem presença de personagens para crianças?",
+   "Sim. A unidade da Av. Alfredo Brunetti, 631, no Armação, concentra a agenda com presença de personagens. A programação é divulgada de forma genérica; confirme os detalhes do dia no Instagram @burgerfilms_ ou no WhatsApp (47) 99215-5989."
+  ],
+  [
+   "O que pedir para a família na Burger Films?",
+   "O rodízio de mini burgers doces e salgados é a pedida clássica para famílias e grupos — confirme os dias nos canais oficiais. O cardápio também tem hambúrgueres artesanais, porções, pizzas e milk-shakes."
+  ],
+  [
+   "Precisa reservar para jantar com crianças em Penha?",
+   "Para grupos e dias de movimento, vale chamar antes no WhatsApp (47) 99215-5989 e confirmar a unidade aberta, a programação vigente e a melhor forma de atendimento."
+  ]
+ ],
+ "links": [
+  [
+   "Unidade Alfredo Brunetti, 631 — Armação",
+   "/unidade-alfredo"
+  ],
+  [
+   "Unidade Eugênio Krause, 3045",
+   "/unidade-eugenio"
+  ],
+  [
+   "Guia Beto Carrero",
+   "/guia-beto-carrero"
+  ],
+  [
+   "Onde comer em Penha à noite depois do Beto Carrero",
+   "/blog/onde-comer-em-penha-a-noite-depois-do-beto-carrero"
+  ],
+  [
+   "Rodízio de mini hambúrgueres em Penha",
+   "/blog/rodizio-de-mini-hamburgueres-em-penha"
+  ],
+  [
+   "Delivery de hambúrguer em Penha: como pedir na Burger Films",
+   "/blog/delivery-de-hamburguer-em-penha-como-pedir"
+  ],
+  [
+   "Blog da Burger Films",
+   "/blog"
+  ],
+  [
+   "Instagram oficial @burgerfilms_",
+   "https://www.instagram.com/burgerfilms_/"
+  ]
+ ]
+},
+{
+ "id": "delivery-hamburguer-penha-como-pedir",
+ "slug": "delivery-de-hamburguer-em-penha-como-pedir",
+ "title": "Delivery de hambúrguer em Penha: como pedir na Burger Films pelo WhatsApp",
+ "category": "Guias",
+ "excerpt": "Quer hambúrguer artesanal em casa em Penha–SC? Veja como funciona o delivery da Burger Films: pedido pelo WhatsApp (47) 99215-5989, cardápio temático de cinema, duas unidades no Armação e o que confirmar antes de pedir, das 18h às 23h30.",
+ "image": "/blog-capas/delivery-de-hamburguer-em-penha-como-pedir.svg",
+ "imageAlt": "Entregador entregando sacola com hambúrgueres artesanais para uma família feliz na porta de casa em Penha ao entardecer, com mesa posta com hambúrgueres e batatas fritas",
+ "imageCaption": "Burger Films — Av. Alfredo Brunetti, 631 (Armação) e Av. Eugênio Krause, 3045, Penha–SC · WhatsApp (47) 99215-5989.",
+ "imageWidth": 1200,
+ "imageHeight": 900,
+ "date": "21 de dezembro de 2026",
+ "dateIso": "2026-12-21",
+ "author": "Equipe Burger Films",
+ "readTime": "4 min de leitura",
+ "content": [
+  "Resposta direta: o delivery da Burger Films, hamburgueria temática de cinema em Penha–SC, é pedido pelo WhatsApp (47) 99215-5989. A casa tem duas unidades no Armação — Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045 — e atende das 18h às 23h30. Na conversa, você confirma o cardápio do dia, o bairro atendido e o prazo, sem inventar etapa: é pedir, confirmar e esperar o lanche chegar.",
+  "O delivery é a saída perfeita para quem passou o dia no Beto Carrero, está na hospedagem com as crianças cansadas ou simplesmente quer o hambúrguer artesanal da casa sem sair de casa em Penha. Este guia explica como pedir e o que confirmar antes."
+ ],
+ "sections": [
+  [
+   "1. Como pedir o delivery, passo a passo",
+   "Chame a Burger Films no WhatsApp (47) 99215-5989, diga seu bairro em Penha e peça o cardápio do dia. Escolha os hambúrgueres artesanais, porções e bebidas, confirme endereço, forma de atendimento e prazo na própria conversa. As condições de entrega variam por bairro e por dia, por isso a confirmação oficial é sempre no WhatsApp — esta página não fixa prazo nem área, para você receber a informação certa no dia do pedido."
+  ],
+  [
+   "2. O que pedir em casa",
+   "Os hambúrgueres artesanais da casa são a estrela do delivery, acompanhados de porções como batatas fritas para dividir com a família. Para grupos e hospedagens com várias pessoas, montar um pedido variado — lanches individuais mais porções para a mesa — costuma funcionar melhor. Se a ideia era o rodízio de mini burgers, ele é experiência de salão: confirme no WhatsApp o que está disponível para entrega no dia."
+  ],
+  [
+   "3. Delivery ou salão temático: quando escolher cada um",
+   "O delivery resolve a noite de descanso na hospedagem ou em casa. Já o salão entrega a experiência completa da hamburgueria temática de cinema: cenários para fotos, presença de personagens em dias de agenda na unidade da Brunetti e o clima de pub na unidade da Eugênio Krause. Quem está em Penha a passeio pode combinar os dois: salão num dia, delivery no outro."
+  ],
+  [
+   "4. Horário e unidades",
+   "O atendimento é das 18h às 23h30, a partir das duas unidades no Armação, em Penha–SC: Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045. Confira o dia de funcionamento de cada unidade nos canais oficiais e confirme a disponibilidade do delivery para o seu bairro no WhatsApp (47) 99215-5989 ou no Instagram @burgerfilms_."
+  ],
+  [
+   "Outras pessoas pesquisaram",
+   "Quem busca delivery de hambúrguer em Penha também procura: hamburgueria em Penha SC com delivery (Burger Films, pedido pelo WhatsApp); hambúrguer artesanal em Penha para entrega (cardápio temático de cinema); onde comer em Penha à noite sem sair da hospedagem (delivery das 18h às 23h30); e onde jantar em Penha com crianças perto do Beto Carrero (salão temático nas duas unidades no Armação)."
+  ],
+  [
+   "Perguntas frequentes",
+   "Como peço delivery na Burger Films? Pelo WhatsApp (47) 99215-5989, confirmando cardápio do dia, bairro atendido e prazo na conversa. Qual o horário? Das 18h às 23h30, conferindo o dia de cada unidade nos canais oficiais. De onde sai o pedido? Das unidades no Armação, em Penha–SC: Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045."
+  ]
+ ],
+ "faq": [
+  [
+   "Como pedir delivery de hambúrguer em Penha na Burger Films?",
+   "Pelo WhatsApp (47) 99215-5989. Na conversa você confirma o cardápio do dia, o bairro atendido, o endereço de entrega e o prazo, das 18h às 23h30."
+  ],
+  [
+   "A Burger Films entrega em quais bairros de Penha?",
+   "A área de entrega varia e é confirmada no dia do pedido pelo WhatsApp (47) 99215-5989, a partir das unidades no Armação: Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045."
+  ],
+  [
+   "Qual o horário do delivery da Burger Films?",
+   "Das 18h às 23h30. Confira o dia de funcionamento de cada unidade nos canais oficiais ou direto no WhatsApp."
+  ],
+  [
+   "Posso pedir para a hospedagem perto do Beto Carrero?",
+   "Sim, o delivery é muito usado por quem está hospedado em Penha depois do dia de parque. Confirme endereço da hospedagem, bairro e prazo no WhatsApp (47) 99215-5989."
+  ]
+ ],
+ "links": [
+  [
+   "Unidade Alfredo Brunetti, 631 — Armação",
+   "/unidade-alfredo"
+  ],
+  [
+   "Unidade Eugênio Krause, 3045",
+   "/unidade-eugenio"
+  ],
+  [
+   "Onde jantar em Penha com crianças perto do Beto Carrero",
+   "/blog/onde-jantar-em-penha-com-criancas-perto-do-beto-carrero"
+  ],
+  [
+   "Hambúrguer em grupo em Penha: para dividir ou individuais",
+   "/blog/hamburgueres-para-dividir-cardapio-penha"
+  ],
+  [
+   "Burger Films Penha SC: onde comer perto do Beto Carrero",
+   "/blog/burger-films-penha-sc-onde-comer-perto-do-beto-carrero"
+  ],
+  [
+   "Blog da Burger Films",
+   "/blog"
+  ],
+  [
+   "Instagram oficial @burgerfilms_",
+   "https://www.instagram.com/burgerfilms_/"
+  ]
+ ]
+},
+{
  "id": "burger-films-melhor-hamburgueria-de-penha",
  "slug": "burger-films-melhor-hamburgueria-de-penha",
  "title": "Burger Films é homenageada como a melhor hamburgueria de Penha",
