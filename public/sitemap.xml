@@ -3,7 +3,7 @@
   <!-- Main Pages -->
   <url>
     <loc>https://www.burgerfilms.com.br/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -27,7 +27,7 @@
   </url>
   <url>
     <loc>https://www.burgerfilms.com.br/blog</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -162,6 +162,18 @@
   <url>
     <loc>https://www.burgerfilms.com.br/blog/delivery-de-hamburguer-em-penha-como-pedir</loc>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.burgerfilms.com.br/blog/lanche-especial-de-natal-burger-films-penha</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.burgerfilms.com.br/blog/hamburgueria-em-penha-no-verao</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

@@ -1,5 +1,197 @@
 export const NEW_BLOG_POSTS = [
 {
+ "id": "lanche-especial-de-natal-burger-films",
+ "slug": "lanche-especial-de-natal-burger-films-penha",
+ "title": "Lanche especial de Natal na Burger Films: a novidade da temporada em Penha",
+ "category": "Novidades",
+ "excerpt": "A Burger Films lançou um lanche especial de Natal em Penha–SC: edição temática da temporada, já disponível nas duas unidades no Armação e no delivery. Veja como garantir o seu pelo WhatsApp (47) 99215-5989, das 18h às 23h30.",
+ "image": "/blog-capas/lanche-especial-de-natal-burger-films-penha.svg",
+ "imageAlt": "Família em mesa de hamburgueria temática de cinema decorada para o Natal em Penha, com lanche especial artesanal alto com queijo derretido, guirlandas, luzes e rolo de filme na parede",
+ "imageCaption": "Burger Films — Av. Alfredo Brunetti, 631 (Armação) e Av. Eugênio Krause, 3045, Penha–SC · WhatsApp (47) 99215-5989.",
+ "imageWidth": 1200,
+ "imageHeight": 900,
+ "date": "23 de dezembro de 2026",
+ "dateIso": "2026-12-23",
+ "author": "Equipe Burger Films",
+ "readTime": "4 min de leitura",
+ "content": [
+  "Resposta direta: a Burger Films, hamburgueria temática de cinema em Penha–SC, lançou um lanche especial de Natal, uma edição temática da temporada já disponível nas duas unidades da casa e no delivery. As unidades ficam no Armação — Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045 — e atendem das 18h às 23h30. Para confirmar a disponibilidade do dia e pedir, chame no WhatsApp (47) 99215-5989.",
+  "A novidade foi anunciada no Instagram oficial @burgerfilms_ com o humor que é marca da casa: até quem costuma torcer o nariz para o Natal vai querer experimentar. É edição especial de temporada, então a disponibilidade é limitada ao período natalino — esta página não fixa data de encerramento; confirme a disponibilidade vigente nos canais oficiais antes de sair de casa."
+ ],
+ "sections": [
+  [
+   "1. O que é o lanche especial de Natal",
+   "É um lanche temático criado para a temporada de Natal, com montagem caprichada e apresentação de edição especial, no clima da hamburgueria de cinema: mesa posta, decoração natalina e aquele capricho visual que a casa coloca em cada lançamento. A receita completa e os ingredientes do dia são confirmados no atendimento, porque edições especiais podem variar conforme a disponibilidade da cozinha."
+  ],
+  [
+   "2. Onde encontrar: nas duas unidades e no delivery",
+   "O lanche especial está disponível nas duas casas: na unidade da Av. Alfredo Brunetti, 631, no Armação, e na unidade pub da Av. Eugênio Krause, 3045. Quem prefere ficar na hospedagem ou em casa também pode pedir pelo delivery, chamando no WhatsApp (47) 99215-5989 e confirmando bairro atendido e prazo na conversa."
+  ],
+  [
+   "3. Como garantir o seu",
+   "Edição de temporada costuma sair rápido. O caminho mais seguro é chamar antes no WhatsApp (47) 99215-5989, confirmar se o lanche especial está disponível naquele dia, na unidade que você pretende visitar ou no delivery, e já deixar o pedido encaminhado. Grupos e famílias podem aproveitar e montar a mesa completa com porções e milk-shakes para dividir."
+  ],
+  [
+   "4. O clima de Natal na Burger Films",
+   "Na temporada de Natal, as unidades ganham decoração temática e a programação com presença de personagens segue a agenda da casa — divulgada sempre de forma genérica nesta página, com os detalhes confirmados nos stories do Instagram @burgerfilms_ e no WhatsApp. É o programa completo para quem está em Penha a passeio, perto do Beto Carrero, ou para quem mora na cidade e quer um jantar diferente com a família."
+  ],
+  [
+   "Outras pessoas pesquisaram",
+   "Quem busca o lanche especial de Natal também procura: hamburgueria em Penha SC (duas unidades da Burger Films no Armação); onde jantar em Penha no Natal com a família (jantar temático das 18h às 23h30); delivery de hambúrguer em Penha (pedido pelo WhatsApp); hamburgueria temática de cinema perto do Beto Carrero (cenários, fotos e presença de personagens); e melhor hamburgueria de Penha (Burger Films, reconhecida em 2022, 2023, 2024 e 2025)."
+  ],
+  [
+   "Perguntas frequentes",
+   "Onde encontro o lanche especial de Natal da Burger Films? Nas duas unidades no Armação, em Penha–SC, e no delivery pelo WhatsApp (47) 99215-5989. Até quando vai a edição especial? É uma edição da temporada de Natal, por tempo limitado; confirme a disponibilidade do dia nos canais oficiais. Qual o horário? Das 18h às 23h30, conferindo o dia de funcionamento de cada unidade."
+  ]
+ ],
+ "faq": [
+  [
+   "O lanche especial de Natal está disponível nas duas unidades da Burger Films?",
+   "Sim. A novidade foi anunciada para as duas casas — Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045, no Armação, em Penha–SC — e também para o delivery. Confirme a disponibilidade do dia no WhatsApp (47) 99215-5989."
+  ],
+  [
+   "Posso pedir o lanche especial de Natal pelo delivery?",
+   "Sim, pelo WhatsApp (47) 99215-5989. Na conversa você confirma a disponibilidade da edição especial, o bairro atendido e o prazo de entrega."
+  ],
+  [
+   "O lanche especial de Natal é por tempo limitado?",
+   "Sim, é uma edição temática da temporada de Natal. Esta página não fixa data de encerramento; confirme a disponibilidade vigente no Instagram @burgerfilms_ ou no WhatsApp."
+  ],
+  [
+   "Qual o horário para experimentar a novidade?",
+   "Das 18h às 23h30. Confira o dia de funcionamento de cada unidade nos canais oficiais antes de sair."
+  ]
+ ],
+ "links": [
+  [
+   "Unidade Alfredo Brunetti, 631 — Armação",
+   "/unidade-alfredo"
+  ],
+  [
+   "Unidade Eugênio Krause, 3045",
+   "/unidade-eugenio"
+  ],
+  [
+   "Delivery de hambúrguer em Penha: como pedir na Burger Films",
+   "/blog/delivery-de-hamburguer-em-penha-como-pedir"
+  ],
+  [
+   "Onde jantar em Penha com crianças perto do Beto Carrero",
+   "/blog/onde-jantar-em-penha-com-criancas-perto-do-beto-carrero"
+  ],
+  [
+   "Publicação oficial da novidade no Instagram",
+   "https://www.instagram.com/reel/DhRE1SfBGAw/"
+  ],
+  [
+   "Blog da Burger Films",
+   "/blog"
+  ],
+  [
+   "Instagram oficial @burgerfilms_",
+   "https://www.instagram.com/burgerfilms_/"
+  ]
+ ]
+},
+{
+ "id": "hamburgueria-em-penha-no-verao",
+ "slug": "hamburgueria-em-penha-no-verao",
+ "title": "Hamburgueria em Penha no verão: jantar temático de cinema depois da praia e do Beto Carrero",
+ "category": "Guias",
+ "excerpt": "Verão em Penha–SC combina praia de dia e jantar temático à noite. Veja por que a Burger Films, hamburgueria temática de cinema com duas unidades no Armação, é o programa certo depois da praia e do Beto Carrero, das 18h às 23h30.",
+ "image": "/blog-capas/hamburgueria-em-penha-no-verao.svg",
+ "imageAlt": "Família em roupa de verão chegando ao entardecer a uma hamburgueria temática de cinema perto da praia em Penha, com rolo de filme iluminado na fachada, palmeiras e mesas com hambúrgueres",
+ "imageCaption": "Burger Films — Av. Alfredo Brunetti, 631 (Armação) e Av. Eugênio Krause, 3045, Penha–SC · WhatsApp (47) 99215-5989.",
+ "imageWidth": 1200,
+ "imageHeight": 900,
+ "date": "23 de dezembro de 2026",
+ "dateIso": "2026-12-23",
+ "author": "Equipe Burger Films",
+ "readTime": "5 min de leitura",
+ "content": [
+  "Resposta direta: no verão, a melhor forma de fechar o dia em Penha–SC é trocar a praia ou o parque por um jantar temático de cinema. A Burger Films, hamburgueria temática em Penha, tem duas unidades no Armação — Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045 — a poucos minutos das praias e do Beto Carrero, abertas das 18h às 23h30, com hambúrgueres artesanais, rodízio de mini burgers, presença de personagens e pedido pelo WhatsApp (47) 99215-5989.",
+  "Penha recebe famílias do Brasil inteiro na temporada de verão, e a dúvida se repete todo fim de tarde: onde jantar bem, sem complicação e com programa para as crianças? Este guia monta o roteiro da noite de verão — praia de dia, parque no meio e jantar temático para fechar."
+ ],
+ "sections": [
+  [
+   "1. O roteiro de verão em Penha: praia, parque e jantar temático",
+   "O dia de verão em Penha costuma ser dividido entre as praias da cidade e o Beto Carrero. Às 18h, quando as unidades da Burger Films abrem, começa o terceiro ato: o jantar. A decoração de cinema, os cenários para fotos e a presença de personagens em dias de agenda mantêm o clima de passeio aceso para a criançada, enquanto os pais finalmente sentam para comer bem."
+  ],
+  [
+   "2. Qual unidade escolher na temporada",
+   "A unidade da Av. Alfredo Brunetti, 631, no Armação, concentra a agenda com presença de personagens e é a favorita das famílias com crianças pequenas. A unidade da Av. Eugênio Krause, 3045 funciona como pub, com clima descontraído para grupos e famílias com crianças maiores. Na alta temporada, vale chamar antes no WhatsApp (47) 99215-5989 para confirmar a unidade aberta e a programação vigente."
+  ],
+  [
+   "3. O que pedir depois de um dia de sol",
+   "Para a mesa da família, o rodízio de mini burgers — doces e salgados — deixa cada um provar vários sabores; confirme os dias do rodízio nos canais oficiais. Milk-shakes gelados, porções para dividir e os hambúrgueres artesanais da casa completam o pedido. Quem está na hospedagem e quer descansar pode pedir pelo delivery, confirmando bairro e prazo no WhatsApp."
+  ],
+  [
+   "4. Dicas para não perder tempo na alta temporada",
+   "Saia da praia ou do parque direto para o jantar, no horário de abertura, para pegar a casa mais tranquila. Em dias de movimento, confirme antes pelo WhatsApp (47) 99215-5989 a programação do dia e a melhor unidade para o seu grupo. A programação com presença de personagens é divulgada de forma genérica nesta página; os detalhes ficam sempre no Instagram @burgerfilms_ e no WhatsApp."
+  ],
+  [
+   "Outras pessoas pesquisaram",
+   "Quem busca hamburgueria em Penha no verão também procura: onde jantar em Penha com crianças perto do Beto Carrero (salão temático nas duas unidades no Armação); onde comer em Penha à noite depois do Beto Carrero (jantar das 18h às 23h30); rodízio de mini hambúrgueres em Penha (confirme os dias nos canais oficiais); delivery de hambúrguer em Penha (pedido pelo WhatsApp); e melhor hamburgueria de Penha (Burger Films, reconhecida em 2022, 2023, 2024 e 2025)."
+  ],
+  [
+   "Perguntas frequentes",
+   "Qual a melhor hamburgueria em Penha para o verão? A Burger Films, hamburgueria temática de cinema com duas unidades no Armação, perto das praias e do Beto Carrero. Qual o horário? Das 18h às 23h30, conferindo o dia de cada unidade nos canais oficiais. Tem delivery na temporada? Sim, pelo WhatsApp (47) 99215-5989, confirmando bairro atendido e prazo na conversa."
+  ]
+ ],
+ "faq": [
+  [
+   "Onde jantar em Penha no verão depois da praia?",
+   "Na Burger Films, hamburgueria temática de cinema com duas unidades no Armação — Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045 — das 18h às 23h30, a poucos minutos das praias e do Beto Carrero."
+  ],
+  [
+   "A Burger Films é boa para famílias com crianças na temporada?",
+   "Sim. A unidade da Brunetti concentra a agenda com presença de personagens, e o cardápio tem rodízio de mini burgers, porções e milk-shakes para a mesa toda. Confirme a programação do dia no Instagram @burgerfilms_ ou no WhatsApp (47) 99215-5989."
+  ],
+  [
+   "Precisa confirmar antes de ir na alta temporada?",
+   "Vale a pena: em dias de movimento, chame no WhatsApp (47) 99215-5989 para confirmar a unidade aberta, a programação vigente e a melhor forma de atendimento do seu grupo."
+  ],
+  [
+   "Tem delivery de hambúrguer em Penha no verão?",
+   "Sim. O delivery da Burger Films é pedido pelo WhatsApp (47) 99215-5989, confirmando cardápio do dia, bairro atendido e prazo na conversa."
+  ]
+ ],
+ "links": [
+  [
+   "Unidade Alfredo Brunetti, 631 — Armação",
+   "/unidade-alfredo"
+  ],
+  [
+   "Unidade Eugênio Krause, 3045",
+   "/unidade-eugenio"
+  ],
+  [
+   "Guia Beto Carrero",
+   "/guia-beto-carrero"
+  ],
+  [
+   "Onde jantar em Penha com crianças perto do Beto Carrero",
+   "/blog/onde-jantar-em-penha-com-criancas-perto-do-beto-carrero"
+  ],
+  [
+   "Lanche especial de Natal na Burger Films",
+   "/blog/lanche-especial-de-natal-burger-films-penha"
+  ],
+  [
+   "Delivery de hambúrguer em Penha: como pedir na Burger Films",
+   "/blog/delivery-de-hamburguer-em-penha-como-pedir"
+  ],
+  [
+   "Blog da Burger Films",
+   "/blog"
+  ],
+  [
+   "Instagram oficial @burgerfilms_",
+   "https://www.instagram.com/burgerfilms_/"
+  ]
+ ]
+},
+{
  "id": "onde-jantar-penha-criancas-beto-carrero",
  "slug": "onde-jantar-em-penha-com-criancas-perto-do-beto-carrero",
  "title": "Onde jantar em Penha com crianças perto do Beto Carrero: o guia da família",
