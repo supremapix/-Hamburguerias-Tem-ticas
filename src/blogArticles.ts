@@ -1,5 +1,193 @@
 export const NEW_BLOG_POSTS = [
 {
+ "id": "combo-especial-tematico-no-delivery",
+ "slug": "combo-especial-tematico-no-delivery-burger-films",
+ "title": "Combo especial temático no delivery da Burger Films: a magia do cinema em casa, em Penha",
+ "category": "Novidades",
+ "excerpt": "A Burger Films levou o combo especial temático para o delivery em Penha–SC: a experiência da hamburgueria de cinema chega em casa pelo WhatsApp (47) 99215-5989, das 18h às 23h30, e também espera por você nas duas unidades no Armação.",
+ "image": "/blog-capas/combo-especial-tematico-no-delivery-burger-films.svg",
+ "imageAlt": "Família em casa em Penha recebendo à noite a entrega de um combo temático de hamburgueria de cinema, com caixa de delivery na mesa e filme prestes a começar na TV",
+ "imageCaption": "Burger Films — Av. Alfredo Brunetti, 631 (Armação) e Av. Eugênio Krause, 3045, Penha–SC · WhatsApp (47) 99215-5989.",
+ "imageWidth": 1200,
+ "imageHeight": 900,
+ "date": "25 de dezembro de 2026",
+ "dateIso": "2026-12-25",
+ "author": "Equipe Burger Films",
+ "readTime": "4 min de leitura",
+ "content": [
+  "Resposta direta: o combo especial temático da Burger Films, hamburgueria temática de cinema em Penha–SC, agora também chega pelo delivery. Você pede pelo WhatsApp (47) 99215-5989, das 18h às 23h30, confirma o cardápio do dia, o bairro atendido e o prazo na conversa, e transforma a noite em casa numa sessão de cinema com hambúrguer artesanal. Quem prefere sair encontra a mesma novidade nas duas unidades no Armação: Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045.",
+  "A novidade foi anunciada no Instagram oficial @burgerfilms_: a ideia é levar um pouquinho da magia da casa para dentro de casa — montar o filme favorito na TV, fazer o pedido e aproveitar a experiência temática sem sair do sofá. Esta página descreve a novidade de forma genérica, sem nomear personagens ou atrações; os detalhes do combo vigente são sempre confirmados nos canais oficiais."
+ ],
+ "sections": [
+  [
+   "1. O que é o combo especial temático",
+   "É uma edição especial do cardápio, montada no clima dos grandes sucessos de cinema que inspiram a casa: apresentação caprichada, itens pensados para compartilhar e aquele cuidado visual que a Burger Films coloca em cada lançamento. Como é edição especial, a composição e a disponibilidade podem variar; a receita completa do dia é confirmada no atendimento pelo WhatsApp."
+  ],
+  [
+   "2. Como pedir o combo pelo delivery",
+   "Chame no WhatsApp (47) 99215-5989, peça o combo especial temático e confirme a disponibilidade do dia, o bairro atendido e o prazo de entrega. O delivery funciona no horário da casa, das 18h às 23h30. A dica da casa é simples: coloque o filme preferido para rodar, faça o pedido e deixe a experiência chegar pronta à sua porta."
+  ],
+  [
+   "3. Prefere viver a experiência na casa?",
+   "O combo também espera por você nas duas unidades no Armação, em Penha–SC: a unidade da Av. Alfredo Brunetti, 631, e a unidade pub da Av. Eugênio Krause, 3045. No salão, a experiência é completa: cenários de cinema para fotos, clima temático e a programação com presença de personagens, divulgada sempre de forma genérica nesta página, com detalhes nos stories do Instagram @burgerfilms_ e no WhatsApp."
+  ],
+  [
+   "4. Para quem está em Penha a passeio",
+   "Quem está hospedado em Penha, perto do Beto Carrero, e quer descansar depois do parque também pode pedir o combo no delivery: confirme no WhatsApp se o endereço da hospedagem está na área atendida e o prazo estimado. É o programa perfeito para fechar o dia de verão sem sair da hospedagem."
+  ],
+  [
+   "Outras pessoas pesquisaram",
+   "Quem busca o combo especial temático também procura: delivery de hambúrguer em Penha (pedido pelo WhatsApp da Burger Films); hamburgueria em Penha SC (duas unidades no Armação); hamburgueria temática de cinema perto do Beto Carrero (cenários, fotos e presença de personagens); lanche especial de Natal na Burger Films (edição da temporada nas unidades e no delivery); e melhor hamburgueria de Penha (Burger Films, reconhecida em 2022, 2023, 2024 e 2025)."
+  ],
+  [
+   "Perguntas frequentes",
+   "O combo especial temático está disponível no delivery? Sim, pelo WhatsApp (47) 99215-5989, confirmando disponibilidade, bairro atendido e prazo na conversa. Também tem nas unidades? Sim, nas duas casas no Armação — Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045. Qual o horário? Das 18h às 23h30, conferindo o dia de funcionamento de cada unidade."
+  ]
+ ],
+ "faq": [
+  [
+   "O combo especial temático da Burger Films está disponível no delivery?",
+   "Sim. A novidade foi anunciada para o delivery da casa: peça pelo WhatsApp (47) 99215-5989 e confirme a disponibilidade do dia, o bairro atendido e o prazo de entrega."
+  ],
+  [
+   "Também posso experimentar o combo nas unidades?",
+   "Sim, nas duas unidades no Armação, em Penha–SC — Av. Alfredo Brunetti, 631 e Av. Eugênio Krause, 3045 — das 18h às 23h30."
+  ],
+  [
+   "O combo especial temático é por tempo limitado?",
+   "É uma edição especial do cardápio e pode variar conforme a disponibilidade. Esta página não fixa datas; confirme a vigência no Instagram @burgerfilms_ ou no WhatsApp (47) 99215-5989."
+  ],
+  [
+   "Estou hospedado em Penha, perto do Beto Carrero. Posso pedir?",
+   "Pode chamar no WhatsApp (47) 99215-5989 e confirmar se o endereço da sua hospedagem está na área atendida e qual o prazo estimado de entrega."
+  ]
+ ],
+ "links": [
+  [
+   "Publicação oficial da novidade no Instagram",
+   "https://www.instagram.com/reel/DhOqZ6ThqNq/"
+  ],
+  [
+   "Delivery de hambúrguer em Penha: como pedir na Burger Films",
+   "/blog/delivery-de-hamburguer-em-penha-como-pedir"
+  ],
+  [
+   "Lanche especial de Natal na Burger Films",
+   "/blog/lanche-especial-de-natal-burger-films-penha"
+  ],
+  [
+   "Unidade Alfredo Brunetti, 631 — Armação",
+   "/unidade-alfredo"
+  ],
+  [
+   "Unidade Eugênio Krause, 3045",
+   "/unidade-eugenio"
+  ],
+  [
+   "Blog da Burger Films",
+   "/blog"
+  ],
+  [
+   "Instagram oficial @burgerfilms_",
+   "https://www.instagram.com/burgerfilms_/"
+  ]
+ ]
+},
+{
+ "id": "hamburgueria-na-eugenio-krause-penha",
+ "slug": "hamburgueria-na-eugenio-krause-penha-unidade-pub-burger-films",
+ "title": "Hamburgueria na Eugênio Krause, em Penha: conheça a unidade pub da Burger Films",
+ "category": "Guias",
+ "excerpt": "Procurando hamburgueria na Av. Eugênio Krause, em Penha–SC? A unidade pub da Burger Films fica no nº 3045, no Armação: hambúrgueres artesanais, clima de pub temático de cinema, música ao vivo e programação genérica, das 18h às 23h30.",
+ "image": "/blog-capas/hamburgueria-na-eugenio-krause-penha-unidade-pub.svg",
+ "imageAlt": "Fachada ao entardecer de hamburgueria pub temática de cinema na Av. Eugênio Krause em Penha, com luzes quentes, rolo de filme na decoração e grupos de amigos e famílias nas mesas externas com hambúrgueres",
+ "imageCaption": "Burger Films — Av. Alfredo Brunetti, 631 (Armação) e Av. Eugênio Krause, 3045, Penha–SC · WhatsApp (47) 99215-5989.",
+ "imageWidth": 1200,
+ "imageHeight": 900,
+ "date": "25 de dezembro de 2026",
+ "dateIso": "2026-12-25",
+ "author": "Equipe Burger Films",
+ "readTime": "5 min de leitura",
+ "content": [
+  "Resposta direta: na Av. Eugênio Krause, em Penha–SC, a hamburgueria é a unidade pub da Burger Films, no nº 3045, no Armação. É a segunda casa da hamburgueria temática de cinema eleita a melhor de Penha em 2022, 2023, 2024 e 2025: hambúrgueres artesanais, clima descontraído de pub, programação com música ao vivo e presença de personagens de forma genérica, das 18h às 23h30. Dúvidas e reservas de grupo pelo WhatsApp (47) 99215-5989.",
+  "A Av. Eugênio Krause é um dos endereços mais movimentados de Penha, caminho de quem vai e volta das praias e do Beto Carrero. Este guia apresenta a unidade pub da Burger Films para quem busca onde jantar na avenida — e explica quando vale mais a pena ir à unidade da Brunetti."
+ ],
+ "sections": [
+  [
+   "1. Onde fica a unidade pub da Burger Films",
+   "A unidade fica na Av. Eugênio Krause, 3045, no Armação, em Penha–SC. É o endereço do pub da casa: ambiente descontraído, mesas para grupos e famílias, e a temática de cinema presente na decoração e nos cenários para fotos. A outra unidade, na Av. Alfredo Brunetti, 631, também fica no Armação, a poucos minutos dali."
+  ],
+  [
+   "2. O clima da unidade: pub temático de cinema",
+   "Na Eugênio Krause, o programa é o jantar com clima de pub: hambúrgueres artesanais, porções para dividir, milk-shakes e drinks da casa, com programação que pode incluir música ao vivo e presença de personagens. A programação é divulgada sempre de forma genérica nesta página — sem nomes de atrações nem datas fixas; os detalhes da semana ficam nos stories do Instagram @burgerfilms_ e no WhatsApp (47) 99215-5989."
+  ],
+  [
+   "3. Eugênio Krause ou Brunetti: qual unidade escolher?",
+   "Para grupos de amigos e famílias com crianças maiores, a unidade pub da Eugênio Krause costuma ser a pedida pelo clima descontraído. Para famílias com crianças pequenas que querem a agenda de personagens, a unidade da Av. Alfredo Brunetti, 631 concentra essa programação. Na dúvida, chame no WhatsApp (47) 99215-5989 e confirme a unidade aberta e a programação do dia."
+  ],
+  [
+   "4. Como chegar e como pedir sem sair de casa",
+   "A unidade da Eugênio Krause, 3045 fica no Armação, em Penha–SC, em avenida de fácil acesso para quem está hospedado na região das praias ou voltando do Beto Carrero. Quem prefere ficar na hospedagem pode pedir pelo delivery da Burger Films no WhatsApp (47) 99215-5989, confirmando bairro atendido e prazo na conversa."
+  ],
+  [
+   "Outras pessoas pesquisaram",
+   "Quem busca hamburgueria na Eugênio Krause também procura: unidade Eugênio Krause da Burger Films (pub temático no Armação, nº 3045); hamburgueria em Penha SC (duas unidades da Burger Films); onde jantar em Penha com crianças perto do Beto Carrero (jantar temático das 18h às 23h30); delivery de hambúrguer em Penha (pedido pelo WhatsApp); e melhor hamburgueria de Penha (Burger Films, reconhecida em 2022, 2023, 2024 e 2025)."
+  ],
+  [
+   "Perguntas frequentes",
+   "Qual o endereço da unidade pub da Burger Films? Av. Eugênio Krause, 3045, no Armação, em Penha–SC. Qual o horário? Das 18h às 23h30, conferindo o dia de funcionamento nos canais oficiais. A outra unidade fica onde? Na Av. Alfredo Brunetti, 631, também no Armação."
+  ]
+ ],
+ "faq": [
+  [
+   "Onde fica a hamburgueria da Burger Films na Av. Eugênio Krause, em Penha?",
+   "Na Av. Eugênio Krause, 3045, no Armação, em Penha–SC. É a unidade pub da Burger Films, hamburgueria temática de cinema, aberta das 18h às 23h30."
+  ],
+  [
+   "Qual a diferença entre a unidade da Eugênio Krause e a da Brunetti?",
+   "A da Eugênio Krause, 3045 tem clima de pub, ideal para grupos e famílias com crianças maiores. A da Av. Alfredo Brunetti, 631 concentra a agenda com presença de personagens, favorita das famílias com crianças pequenas. Confirme a programação do dia no WhatsApp (47) 99215-5989."
+  ],
+  [
+   "A unidade da Eugênio Krause tem programação com personagens e música ao vivo?",
+   "A programação da casa pode incluir presença de personagens e música ao vivo, divulgadas de forma genérica. Os detalhes da semana são confirmados nos stories do Instagram @burgerfilms_ e no WhatsApp."
+  ],
+  [
+   "Posso pedir delivery estando em Penha?",
+   "Sim, pelo WhatsApp (47) 99215-5989, confirmando o cardápio do dia, o bairro atendido e o prazo de entrega."
+  ]
+ ],
+ "links": [
+  [
+   "Unidade Eugênio Krause, 3045",
+   "/unidade-eugenio"
+  ],
+  [
+   "Unidade Alfredo Brunetti, 631 — Armação",
+   "/unidade-alfredo"
+  ],
+  [
+   "Combo especial temático no delivery da Burger Films",
+   "/blog/combo-especial-tematico-no-delivery-burger-films"
+  ],
+  [
+   "Guia Beto Carrero",
+   "/guia-beto-carrero"
+  ],
+  [
+   "Hamburgueria em Penha no verão",
+   "/blog/hamburgueria-em-penha-no-verao"
+  ],
+  [
+   "Blog da Burger Films",
+   "/blog"
+  ],
+  [
+   "Instagram oficial @burgerfilms_",
+   "https://www.instagram.com/burgerfilms_/"
+  ]
+ ]
+},
+{
  "id": "lanche-especial-de-natal-burger-films",
  "slug": "lanche-especial-de-natal-burger-films-penha",
  "title": "Lanche especial de Natal na Burger Films: a novidade da temporada em Penha",
